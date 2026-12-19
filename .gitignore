@@ -1,0 +1,60 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv*/
+venv*/
+
+# ---- Models / weights / checkpoints (never in repo) ----
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.pkl
+*.npy
+*.npz
+
+# ---- Data (never in repo) ----
+*.jsonl
+*.parquet
+*.arrow
+*.feather
+*.tsv
+# ...except small audit evidence under reports/ (check validation generations,
+# teacher outputs from the Phase-0 validation checks). All <1 MB; keeps the
+# audit trail reproducible.
+!reports/**/*.jsonl
+
+# ---- Logs / run-state / caches ----
+logs/
+*.log
+*.pid
+*.lock
+wandb/
+.DS_Store
+# ...except run-logs captured as validation evidence under reports/.
+!reports/**/*.log
+
+# ---- Local output dirs from a training/eval run ----
+scar_seed_*/
+telemetry.jsonl
+crash.txt
+rivals_cache.jsonl
+pi0_smoke_results.json
+pi0_smoke_stdout.log
+status.txt
+queue.txt
+matrix_progress.md
+acquire_stdout.log
+holder_pids.txt
+acquirer.pid
+
+# ---- IDE / OS ----
+.idea/
+.vscode/
+*.swp
+Thumbs.db

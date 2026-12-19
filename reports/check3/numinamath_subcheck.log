@@ -1,0 +1,37 @@
+Loading NuminaMath-CoT from HF ...
+Generating train split:   0%|          | 0/859494 [00:00<?, ? examples/s]Generating train split:   1%|▏         | 11000/859494 [00:00<00:08, 103467.61 examples/s]Generating train split:   3%|▎         | 26000/859494 [00:00<00:06, 125984.12 examples/s]Generating train split:   5%|▌         | 46000/859494 [00:00<00:05, 153661.51 examples/s]Generating train split:   7%|▋         | 62000/859494 [00:00<00:05, 150371.47 examples/s]Generating train split:   9%|▉         | 81000/859494 [00:00<00:05, 149319.44 examples/s]Generating train split:  11%|█         | 96000/859494 [00:00<00:05, 148642.61 examples/s]Generating train split:  13%|█▎        | 115000/859494 [00:00<00:04, 160211.52 examples/s]Generating train split:  16%|█▌        | 137000/859494 [00:00<00:04, 153582.75 examples/s]Generating train split:  19%|█▊        | 161000/859494 [00:01<00:04, 151286.66 examples/s]Generating train split:  21%|██▏       | 182899/859494 [00:01<00:04, 144462.24 examples/s]Generating train split:  23%|██▎       | 198899/859494 [00:01<00:04, 145114.39 examples/s]Generating train split:  25%|██▌       | 217899/859494 [00:01<00:04, 145274.07 examples/s]Generating train split:  28%|██▊       | 237899/859494 [00:01<00:03, 156809.30 examples/s]Generating train split:  31%|███       | 262899/859494 [00:01<00:03, 157986.29 examples/s]Generating train split:  33%|███▎      | 286899/859494 [00:01<00:03, 149258.96 examples/s]Generating train split:  36%|███▌      | 306899/859494 [00:02<00:03, 159017.33 examples/s]Generating train split:  38%|███▊      | 328899/859494 [00:02<00:03, 153335.49 examples/s]Generating train split:  40%|████      | 344798/859494 [00:02<00:03, 143020.42 examples/s]Generating train split:  42%|████▏     | 363798/859494 [00:02<00:03, 153922.84 examples/s]Generating train split:  44%|████▍     | 379798/859494 [00:02<00:03, 153787.24 examples/s]Generating train split:  46%|████▋     | 398798/859494 [00:02<00:03, 152208.50 examples/s]Generating train split:  48%|████▊     | 414798/859494 [00:02<00:02, 151289.51 examples/s]Generating train split:  51%|█████     | 435798/859494 [00:02<00:02, 153968.07 examples/s]Generating train split:  53%|█████▎    | 456798/859494 [00:02<00:02, 166038.66 examples/s]Generating train split:  56%|█████▌    | 478798/859494 [00:03<00:02, 156634.40 examples/s]Generating train split:  58%|█████▊    | 500798/859494 [00:03<00:02, 150554.89 examples/s]Generating train split:  60%|██████    | 516697/859494 [00:03<00:02, 140338.56 examples/s]Generating train split:  62%|██████▏   | 535697/859494 [00:03<00:02, 150974.02 examples/s]Generating train split:  64%|██████▍   | 552697/859494 [00:03<00:02, 152194.01 examples/s]Generating train split:  67%|██████▋   | 571697/859494 [00:03<00:01, 151696.36 examples/s]Generating train split:  69%|██████▉   | 596697/859494 [00:03<00:01, 152639.82 examples/s]Generating train split:  72%|███████▏  | 619697/859494 [00:04<00:01, 150295.41 examples/s]Generating train split:  75%|███████▍  | 643697/859494 [00:04<00:01, 151452.34 examples/s]Generating train split:  78%|███████▊  | 666697/859494 [00:04<00:01, 149756.32 examples/s]Generating train split:  80%|███████▉  | 684697/859494 [00:04<00:01, 154185.44 examples/s]Generating train split:  83%|████████▎ | 709596/859494 [00:04<00:00, 154934.81 examples/s]Generating train split:  85%|████████▍ | 726596/859494 [00:04<00:00, 156222.66 examples/s]Generating train split:  87%|████████▋ | 743596/859494 [00:04<00:00, 155980.60 examples/s]Generating train split:  89%|████████▊ | 761596/859494 [00:05<00:00, 159885.74 examples/s]Generating train split:  91%|█████████ | 778596/859494 [00:05<00:00, 159363.97 examples/s]Generating train split:  93%|█████████▎| 803596/859494 [00:05<00:00, 151902.67 examples/s]Generating train split:  96%|█████████▌| 823596/859494 [00:05<00:00, 160217.04 examples/s]Generating train split:  99%|█████████▊| 847596/859494 [00:05<00:00, 156734.67 examples/s]Generating train split: 100%|██████████| 859494/859494 [00:05<00:00, 152208.33 examples/s]
+Generating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 19923.54 examples/s]
+  NuminaMath-CoT: 859494 rows, fields = ['source', 'problem', 'solution', 'messages']
+
+=== NuminaMath-CoT per-source row counts ===
+   276554  cn_k12
+   167874  synthetic_math
+   153314  orca_math
+   150563  olympiads
+    62108  synthetic_amc
+    30192  aops_forum
+     7477  math
+     7342  gsm8k
+     4070  amc_aime
+
+  NuminaMath-CoT rows with source='gsm8k': 7342
+  NuminaMath-CoT rows whose source string contains 'gsm8k': 7342
+
+  NuminaMath unique problem-hashes: 814287
+
+Loading MathIF test.jsonl ...
+  MathIF rows: 420
+
+=== MathIF rows by source prefix ===
+  aime                 60
+  huggingfaceh4/gsm8k  90
+  huggingfaceh4/math-500 90
+  zwhe99/simplerl-minerva-math 90
+  zwhe99/simplerl-olympiadbench 90
+
+=== MathIF <-> NuminaMath exact-hash duplicates (canonicalised question text) ===
+  2 MathIF rows match some NuminaMath row by canonicalised-question-hash.
+    mathif[200] id=level2-single-20 src=HuggingFaceH4/MATH-500 -> numina[490591] src=synthetic_math
+    mathif[389] id=olympiad-single-29 src=zwhe99/simplerl-OlympiadBench -> numina[551689] src=olympiads
+
+Full dump written to /mnt/md0/ajay/MTP1_experiment/mtp-experiments/scar_phase0/reports/check3/numinamath_subcheck.json

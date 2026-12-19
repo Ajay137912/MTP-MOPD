@@ -1,0 +1,72 @@
+# SCAR Phase-0 venv_scar — pinned package set
+#
+# Python target: 3.11.18 (cpython via uv). Fallback 3.10 if any pin breaks
+# (none expected on 3.11).
+#
+# Install order matters: torch first (wheel URL), then everything else.
+#
+# User sign-off: 2026-12-14 (G5 + its "small edits" follow-up).
+#   - flash-attn is OPTIONAL; if its build fails fall back to sdpa and do NOT
+#     block the rest of the install.
+#   - IndicTrans2 package pin is IndicTransToolkit; the underlying HF model
+#     ai4bharat/indictrans2-en-indic-1B must be loaded with revision pinned
+#     by git-SHA (captured post-install into reports/env/freeze.txt).
+#
+# Core ML stack — as RESOLVED 2026-12-14 after install
+# NOTE: torch 2.3.1+cu121 was the original pin, but vllm==0.5.5 hard-requires
+# torch==2.4.0, so uv resolved to torch 2.4.0+cu121. Documented as an accepted
+# deviation; still CUDA 12.1 wheel on driver 580.x.
+torch==2.4.0+cu121
+transformers==4.44.2
+vllm==0.5.5
+accelerate==0.33.0
+datasets==2.21.0
+sentencepiece==0.2.0
+safetensors==0.4.5
+numpy==1.26.4
+# pyarrow was not in the original pin; vllm 0.5.5 -> datasets 2.21 -> pyarrow.
+# Latest pyarrow requires numpy 2.x, which breaks torch 2.4 wheel. Pinning 16.1.0.
+pyarrow==16.1.0
+
+# IFEval shim replacements (preferred over the in-tree shims when env exists)
+nltk==3.9.1
+langdetect==1.0.9
+absl-py==2.1.0
+immutabledict==4.2.1
+
+# Translation (CHECK 11 dataset α-path).
+# Original pin was 1.0.2 but PyPI only has 1.1.1 for this toolkit; using 1.1.1.
+# IndicTransToolkit is the pip side; the HF model revision for
+# ai4bharat/indictrans2-en-indic-1B is pinned at load-time (dumped to
+# reports/env/freeze.txt post-install).
+IndicTransToolkit==1.1.1
+
+# Optional perf (don't block install if build fails; sdpa fallback accepted).
+# flash-attn install path tried post-core-install; status recorded in
+# reports/env/freeze.txt.
+
+# pyairports — upstream on PyPI ships 0.0.1 as a dist-info-only wheel (no
+# module code). outlines==0.0.46 (pinned by vllm) imports it at module-init.
+# Workaround: a local 2-file stub installed under
+#     /mnt/md0/ajay/MTP1_experiment/venv_scar/lib/python3.11/site-packages/pyairports/
+# providing an empty AIRPORT_LIST. SCAR never uses vLLM guided decoding, so
+# the real airport data is not needed. The stub is created post-install; it
+# is NOT part of the pip-resolved requirements set. Documented in
+# scar_phase0/reports/env/freeze.txt.
+
+# Minor runtime deps (locked explicitly to make freeze reproducible)
+tokenizers>=0.19,<0.20
+protobuf>=4.21,<5.0
+tqdm>=4.66
+regex>=2024.7.24
+pyyaml>=6.0
+requests>=2.32
+huggingface-hub>=0.24,<0.26
+packaging>=23
+filelock>=3.13
+typing-extensions>=4.11
+
+# Runtime deps vllm/outlines pulled in but didn't declare properly:
+pycountry
+# pyairports pulled in by outlines but on-PyPI wheel is broken — stub installed
+# manually (see note above).

@@ -1,0 +1,1092 @@
+{
+  "D5_rows": 16054,
+  "n": 13,
+  "pairs": {
+    "MathIF": {
+      "test_rows": 420,
+      "d5_unique_hashes": 16054,
+      "test_unique_hashes": 420,
+      "hash_overlap_count": 0,
+      "ngram_overlap_shingles_count": 82,
+      "test_rows_with_any_13gram_match": 28,
+      "d5_rows_with_any_13gram_match": 48,
+      "hash_offenders_sample": [],
+      "ngram_offenders_sample": [
+        {
+          "shingle_decoded": " b, c, d; a = (0,0);",
+          "d5_row_index": 13787,
+          "d5_prompt_snip": "చిత్రంలో, $\\overline{DC}$ అనేది $\\overline{AB}$ కు సమాంతరంగా ఉంటుంది. మనకు $\\angle DCA = 50^\\circ$ మరియు $\\angle ABC = 80^\\circ$ ఉన్నాయి. అలాగే, $\\angle DAC = 30^\\circ$. $\\angle ACB$ ను కనుగొనండి.\n\n[అ",
+          "test_row_index": 220,
+          "test_prompt_snip": "In quadrilateral $ABCD$, angle $BAD$ and angle $CDA$ are trisected as shown. What is the degree measure of angle $AFD$?\n\n[asy]\nsize(150);\npair A , B, C, D; A = (0,0); B = (2, 4); C = (7,4); D = (7, -2"
+        },
+        {
+          "shingle_decoded": "); label(\"$b$\", b, nw); label(\"$c$\",",
+          "d5_row_index": 4627,
+          "d5_prompt_snip": "In the diagram below, $\\|\\overrightarrow{OA}\\| = 2,$ $\\|\\overrightarrow{OB}\\| = 2,$ and $\\|\\overrightarrow{OC}\\| = 2.$  Also, $\\tan \\angle AOC = 3$ and $\\angle BOC = 60^\\circ.$\n\n[asy]\nunitsize(2 cm);\n",
+          "test_row_index": 220,
+          "test_prompt_snip": "In quadrilateral $ABCD$, angle $BAD$ and angle $CDA$ are trisected as shown. What is the degree measure of angle $AFD$?\n\n[asy]\nsize(150);\npair A , B, C, D; A = (0,0); B = (2, 4); C = (7,4); D = (7, -2"
+        },
+        {
+          "shingle_decoded": "a_{1}, a_{2}, \\ldots, a",
+          "d5_row_index": 5697,
+          "d5_prompt_snip": "Prove that if for the positive numbers $a_{1}, a_{2}, \\ldots, a_{n}$ (where $n \\geq 3$) the following inequality holds:\n\n$$\n\\left(a_{1}^{2} + a_{2}^{2} + \\ldots + a_{n}^{2}\\right)^{2} > (n-1)\\left(a_{",
+          "test_row_index": 366,
+          "test_prompt_snip": "Kerry has a list of $n$ integers $a_{1}, a_{2}, \\ldots, a_{n}$ satisfying $a_{1} \\leq a_{2} \\leq \\ldots \\leq a_{n}$. Kerry calculates the pairwise sums of all $m=\\frac{1}{2} n(n-1)$ possible pairs of "
+        },
+        {
+          "shingle_decoded": "} b_{1} c_{1} d_{1}",
+          "d5_row_index": 1564,
+          "d5_prompt_snip": "ఇచ్చిన రేఖాచిత్రంలో, క్యూబ్ \\( A B C D - A_{1} B_{1} C_{1} D_{1} \\) లో, డైహెడ్రల్ కోణం \\( B - A_{1} C - D \\) యొక్క కొలత ఏమిటి?\n\nWrite your entire response, including the reasoning, in Telugu.\n\nYour re",
+          "test_row_index": 352,
+          "test_prompt_snip": "Determine the smallest positive real number $k$ with the following property.\n\nLet $A B C D$ be a convex quadrilateral, and let points $A_{1}, B_{1}, C_{1}$ and $D_{1}$ lie on sides $A B, B C$, $C D$ a"
+        },
+        {
+          "shingle_decoded": " and $b$ is not divisible by the square of any prime",
+          "d5_row_index": 9695,
+          "d5_prompt_snip": "Square $ABCD$ has sides of length 2. Points $E$ and $F$ are on $\\overline{BC}$ and $\\overline{CD}$, respectively, so that $\\triangle AEF$ is a right isosceles triangle with $\\angle AEF = 90^\\circ$. A ",
+          "test_row_index": 4,
+          "test_prompt_snip": "The set of points in 3-dimensional coordinate space that lie in the plane $x+y+z=75$ whose coordinates satisfy the inequalities $x-yz<y-zx<z-xy$ forms three disjoint convex regions. Exactly one of tho"
+        },
+        {
+          "shingle_decoded": "1}, y_{2}, \\ldots, y_{n",
+          "d5_row_index": 6657,
+          "d5_prompt_snip": "\\( x_{1}, x_{2}, \\ldots, x_{n} ; y_{1}, y_{2}, \\ldots, y_{n} \\) நேர்மறை எண்கள் என்றால், பின்னர் நிரூபிக்கவும்\n\n\\[ \n\\sqrt{x_{1} y_{1}}+\\sqrt{x_{2} y_{2}}+\\ldots+\\sqrt{x_{n} y_{n}} \\leqslant \\sqrt{x_{1}",
+          "test_row_index": 361,
+          "test_prompt_snip": "An integer $n \\geqslant 3$ is given. We call an $n$-tuple of real numbers $\\left(x_{1}, x_{2}, \\ldots, x_{n}\\right)$ Shiny if for each permutation $y_{1}, y_{2}, \\ldots, y_{n}$ of these numbers we hav"
+        },
+        {
+          "shingle_decoded": " where $m$ and $n$ are relatively prime positive integers",
+          "d5_row_index": 5945,
+          "d5_prompt_snip": "In triangle $ABC$, $AB=30$ and $AC=18$. The angle bisector of $\\angle A$ intersects $BC$ at point $D$, and point $M$ is the midpoint of $AD$. Let $P$ be the point of the intersection of $AC$ and $BM$.",
+          "test_row_index": 5,
+          "test_prompt_snip": "Let $x,y$ and $z$ be positive real numbers that satisfy the following system of equations:\n\\[\\log_2\\left({x \\over yz}\\right) = {1 \\over 2}\\]\\[\\log_2\\left({y \\over xz}\\right) = {1 \\over 3}\\]\\[\\log_2\\le"
+        },
+        {
+          "shingle_decoded": "_{1}, a_{2}, a_{3}, \\ld",
+          "d5_row_index": 9177,
+          "d5_prompt_snip": "ஒரு வரிசைக்கு \\(a_{1}, a_{2}, a_{3}, \\ldots\\) என்ற சொற்கள் உள்ளன. முதல் சொல் \\(a_{1}=x\\) மற்றும் மூன்றாவது சொல் \\(a_{3}=y\\) ஆகும். வரிசையின் விதிமுறைகள் முதல் காலத்திற்குப் பிறகு ஒவ்வொரு காலமும் அதற்க",
+          "test_row_index": 418,
+          "test_prompt_snip": "Let $m>1$ be an integer. A sequence $a_{1}, a_{2}, a_{3}, \\ldots$ is defined by $a_{1}=a_{2}=1$, $a_{3}=4$, and for all $n \\geq 4$,\n\n$$\na_{n}=m\\left(a_{n-1}+a_{n-2}\\right)-a_{n-3} .\n$$\n\nDetermine all "
+        },
+        {
+          "shingle_decoded": "}{n}$, where $m$ and $n$ are",
+          "d5_row_index": 5945,
+          "d5_prompt_snip": "In triangle $ABC$, $AB=30$ and $AC=18$. The angle bisector of $\\angle A$ intersects $BC$ at point $D$, and point $M$ is the midpoint of $AD$. Let $P$ be the point of the intersection of $AC$ and $BM$.",
+          "test_row_index": 11,
+          "test_prompt_snip": "Torus $T$ is the surface produced by revolving a circle with radius $3$ around an axis in the plane of the circle that is a distance $6$ from the center of the circle (so like a donut). Let $S$ be a s"
+        },
+        {
+          "shingle_decoded": "$ are positive integers and $b$ is not divisible by the",
+          "d5_row_index": 9695,
+          "d5_prompt_snip": "Square $ABCD$ has sides of length 2. Points $E$ and $F$ are on $\\overline{BC}$ and $\\overline{CD}$, respectively, so that $\\triangle AEF$ is a right isosceles triangle with $\\angle AEF = 90^\\circ$. A ",
+          "test_row_index": 4,
+          "test_prompt_snip": "The set of points in 3-dimensional coordinate space that lie in the plane $x+y+z=75$ whose coordinates satisfy the inequalities $x-yz<y-zx<z-xy$ forms three disjoint convex regions. Exactly one of tho"
+        },
+        {
+          "shingle_decoded": " $n$ are relatively prime positive integers. find $m+n",
+          "d5_row_index": 5945,
+          "d5_prompt_snip": "In triangle $ABC$, $AB=30$ and $AC=18$. The angle bisector of $\\angle A$ intersects $BC$ at point $D$, and point $M$ is the midpoint of $AD$. Let $P$ be the point of the intersection of $AC$ and $BM$.",
+          "test_row_index": 5,
+          "test_prompt_snip": "Let $x,y$ and $z$ be positive real numbers that satisfy the following system of equations:\n\\[\\log_2\\left({x \\over yz}\\right) = {1 \\over 2}\\]\\[\\log_2\\left({y \\over xz}\\right) = {1 \\over 3}\\]\\[\\log_2\\le"
+        },
+        {
+          "shingle_decoded": "_{1}, y_{2}, \\ldots, y_{",
+          "d5_row_index": 6657,
+          "d5_prompt_snip": "\\( x_{1}, x_{2}, \\ldots, x_{n} ; y_{1}, y_{2}, \\ldots, y_{n} \\) நேர்மறை எண்கள் என்றால், பின்னர் நிரூபிக்கவும்\n\n\\[ \n\\sqrt{x_{1} y_{1}}+\\sqrt{x_{2} y_{2}}+\\ldots+\\sqrt{x_{n} y_{n}} \\leqslant \\sqrt{x_{1}",
+          "test_row_index": 361,
+          "test_prompt_snip": "An integer $n \\geqslant 3$ is given. We call an $n$-tuple of real numbers $\\left(x_{1}, x_{2}, \\ldots, x_{n}\\right)$ Shiny if for each permutation $y_{1}, y_{2}, \\ldots, y_{n}$ of these numbers we hav"
+        },
+        {
+          "shingle_decoded": "n}$, where $m$ and $n$ are relatively",
+          "d5_row_index": 5945,
+          "d5_prompt_snip": "In triangle $ABC$, $AB=30$ and $AC=18$. The angle bisector of $\\angle A$ intersects $BC$ at point $D$, and point $M$ is the midpoint of $AD$. Let $P$ be the point of the intersection of $AC$ and $BM$.",
+          "test_row_index": 11,
+          "test_prompt_snip": "Torus $T$ is the surface produced by revolving a circle with radius $3$ around an axis in the plane of the circle that is a distance $6$ from the center of the circle (so like a donut). Let $S$ be a s"
+        },
+        {
+          "shingle_decoded": " triangle $abc$ with $\\angle b = 90^\\",
+          "d5_row_index": 1752,
+          "d5_prompt_snip": "In isosceles right triangle $ABC$ with $\\angle B = 90^\\circ$, $AB=AC=10$. Points $D$ and $E$ are the midpoints of $\\overline{AB}$ and $\\overline{AC}$ respectively. Lines $\\overline{CD}$ and $\\overline",
+          "test_row_index": 182,
+          "test_prompt_snip": "In right triangle $ABC$ with $\\angle B = 90^\\circ$, we have $\\sin A = 2\\cos A$.  What is $\\tan A$?"
+        },
+        {
+          "shingle_decoded": "a-\\sqrt{b}}{c}$, where $a",
+          "d5_row_index": 9695,
+          "d5_prompt_snip": "Square $ABCD$ has sides of length 2. Points $E$ and $F$ are on $\\overline{BC}$ and $\\overline{CD}$, respectively, so that $\\triangle AEF$ is a right isosceles triangle with $\\angle AEF = 90^\\circ$. A ",
+          "test_row_index": 20,
+          "test_prompt_snip": "The parabola with equation $y=x^{2}-4$ is rotated $60^{\\circ}$ counterclockwise around the origin. The unique point in the fourth quadrant where the original parabola and its image intersect has $y$-c"
+        },
+        {
+          "shingle_decoded": "m$ and $n$ are relatively prime positive integers. find",
+          "d5_row_index": 5945,
+          "d5_prompt_snip": "In triangle $ABC$, $AB=30$ and $AC=18$. The angle bisector of $\\angle A$ intersects $BC$ at point $D$, and point $M$ is the midpoint of $AD$. Let $P$ be the point of the intersection of $AC$ and $BM$.",
+          "test_row_index": 5,
+          "test_prompt_snip": "Let $x,y$ and $z$ be positive real numbers that satisfy the following system of equations:\n\\[\\log_2\\left({x \\over yz}\\right) = {1 \\over 2}\\]\\[\\log_2\\left({y \\over xz}\\right) = {1 \\over 3}\\]\\[\\log_2\\le"
+        },
+        {
+          "shingle_decoded": "x_{1}, x_{2}, \\ldots, x",
+          "d5_row_index": 8270,
+          "d5_prompt_snip": "\\(x_{1}, x_{2}, \\ldots, x_{n}\\) நேர்மறை உண்மையான எண்களாக இருக்கட்டும், அதன் கூட்டுத்தொகை 1 ஆகும். இதை நிரூபிக்கவும்:\n\n$$\n\\frac{x_{1}}{\\sqrt{1-x_{1}}}+\\frac{x_{2}}{\\sqrt{1-x_{2}}}+\\cdots+\\frac{x_{n}}{\\",
+          "test_row_index": 357,
+          "test_prompt_snip": "For a sequence $x_{1}, x_{2}, \\ldots, x_{n}$ of real numbers, we define its price as\n\n$$\n\\max _{1 \\leqslant i \\leqslant n}\\left|x_{1}+\\cdots+x_{i}\\right|\n$$\n\nGiven $n$ real numbers, Dave and George wa"
+        },
+        {
+          "shingle_decoded": "}{q}\\), where \\(p\\) and \\(q\\) are",
+          "d5_row_index": 2678,
+          "d5_prompt_snip": "The number \\(a=\\frac{p}{q}\\), where \\(p\\) and \\(q\\) are relatively prime positive integers, has the property that the sum of all real numbers \\(x\\) satisfying\n\\[\n\\lfloor x \\rfloor \\cdot \\{x\\} = a \\cdo",
+          "test_row_index": 10,
+          "test_prompt_snip": "Let \\(O=(0,0)\\), \\(A=\\left(\\tfrac{1}{2},0\\right)\\), and \\(B=\\left(0,\\tfrac{\\sqrt{3}}{2}\\right)\\) be points in the coordinate plane. Let \\(\\mathcal{F}\\) be the family of segments \\(\\overline{PQ}\\) of u"
+        },
+        {
+          "shingle_decoded": "overline{ac}\\perp\\overline{cd}$",
+          "d5_row_index": 8930,
+          "d5_prompt_snip": "नीचे दिए गए आरेख में, $ABCD$ एक ऐसा अनुभाग है जो $\\overline{AB}\\parallel \\overline{CD}$ और $\\overline{AC}\\perp\\overline{CD}$ है।  यदि $CD = 10$, $\\tan C = 2$, और $\\tan B = 2.5$, तो $AC$ की लंबाई क्या ",
+          "test_row_index": 173,
+          "test_prompt_snip": "Suppose that $ABCD$ is a trapezoid in which $\\overline{AD}|| \\overline{BC}$.  Given $\\overline{AC}\\perp\\overline{CD}$, $\\overline{AC}$ bisects angle $\\angle BAD$, and $[ABCD]=42$, then compute $[\\tria"
+        },
+        {
+          "shingle_decoded": "_{1}, x_{2}, \\ldots, x_{",
+          "d5_row_index": 2398,
+          "d5_prompt_snip": "Let \\( n \\) be a positive integer. Given that the product of \\( n \\) positive numbers \\( x_{1}, x_{2}, \\ldots, x_{n} \\) is 1, prove that:\n$$\n\\sum_{i=1}^{n}\\left(x_{i} \\sqrt{x_{1}^{2}+x_{2}^{2}+\\cdots+",
+          "test_row_index": 357,
+          "test_prompt_snip": "For a sequence $x_{1}, x_{2}, \\ldots, x_{n}$ of real numbers, we define its price as\n\n$$\n\\max _{1 \\leqslant i \\leqslant n}\\left|x_{1}+\\cdots+x_{i}\\right|\n$$\n\nGiven $n$ real numbers, Dave and George wa"
+        },
+        {
+          "shingle_decoded": " $\\frac{a-\\sqrt{b}}{c}$,",
+          "d5_row_index": 9695,
+          "d5_prompt_snip": "Square $ABCD$ has sides of length 2. Points $E$ and $F$ are on $\\overline{BC}$ and $\\overline{CD}$, respectively, so that $\\triangle AEF$ is a right isosceles triangle with $\\angle AEF = 90^\\circ$. A ",
+          "test_row_index": 20,
+          "test_prompt_snip": "The parabola with equation $y=x^{2}-4$ is rotated $60^{\\circ}$ counterclockwise around the origin. The unique point in the fourth quadrant where the original parabola and its image intersect has $y$-c"
+        },
+        {
+          "shingle_decoded": "}$, where $m$ and $n$ are relatively prime",
+          "d5_row_index": 5945,
+          "d5_prompt_snip": "In triangle $ABC$, $AB=30$ and $AC=18$. The angle bisector of $\\angle A$ intersects $BC$ at point $D$, and point $M$ is the midpoint of $AD$. Let $P$ be the point of the intersection of $AC$ and $BM$.",
+          "test_row_index": 11,
+          "test_prompt_snip": "Torus $T$ is the surface produced by revolving a circle with radius $3$ around an axis in the plane of the circle that is a distance $6$ from the center of the circle (so like a donut). Let $S$ be a s"
+        },
+        {
+          "shingle_decoded": "1}, x_{2}, \\ldots, x_{n",
+          "d5_row_index": 2398,
+          "d5_prompt_snip": "Let \\( n \\) be a positive integer. Given that the product of \\( n \\) positive numbers \\( x_{1}, x_{2}, \\ldots, x_{n} \\) is 1, prove that:\n$$\n\\sum_{i=1}^{n}\\left(x_{i} \\sqrt{x_{1}^{2}+x_{2}^{2}+\\cdots+",
+          "test_row_index": 357,
+          "test_prompt_snip": "For a sequence $x_{1}, x_{2}, \\ldots, x_{n}$ of real numbers, we define its price as\n\n$$\n\\max _{1 \\leqslant i \\leqslant n}\\left|x_{1}+\\cdots+x_{i}\\right|\n$$\n\nGiven $n$ real numbers, Dave and George wa"
+        },
+        {
+          "shingle_decoded": "{1 \\leqslant i \\leqslant",
+          "d5_row_index": 1986,
+          "d5_prompt_snip": "$2n$ వేర్వేరు పూర్ణాంకాలను $a_{1}, a_{2}, \\cdots, a_{n}$ మరియు $b_{1}, b_{2}, \\cdots, b_{n}$ అనే రెండు సమూహాలుగా విభజించండి. నిరూపించండి:\n$$\nT_{n}=\\sum_{\\substack{1 \\leqslant i \\leqslant n \\\\ 1 \\leqsl",
+          "test_row_index": 357,
+          "test_prompt_snip": "For a sequence $x_{1}, x_{2}, \\ldots, x_{n}$ of real numbers, we define its price as\n\n$$\n\\max _{1 \\leqslant i \\leqslant n}\\left|x_{1}+\\cdots+x_{i}\\right|\n$$\n\nGiven $n$ real numbers, Dave and George wa"
+        },
+        {
+          "shingle_decoded": " \\end{pmatrix}$ and $\\begin{pmatrix}",
+          "d5_row_index": 6310,
+          "d5_prompt_snip": "When the vectors $\\begin{pmatrix} 3 \\\\ -4 \\end{pmatrix}$ and $\\begin{pmatrix} -1 \\\\ 6 \\end{pmatrix}$ are both projected onto the same vector $\\mathbf{v},$ the result is $\\mathbf{p}$ in both cases. Fin",
+          "test_row_index": 211,
+          "test_prompt_snip": "Find the dot product of $\\begin{pmatrix} -2 \\\\ 0 \\\\ 7 \\end{pmatrix}$ and $\\begin{pmatrix} 3 \\\\ 4 \\\\ -5 \\end{pmatrix}.$"
+        },
+        {
+          "shingle_decoded": " where \\(p\\) and \\(q\\) are relatively prime positive integers",
+          "d5_row_index": 2678,
+          "d5_prompt_snip": "The number \\(a=\\frac{p}{q}\\), where \\(p\\) and \\(q\\) are relatively prime positive integers, has the property that the sum of all real numbers \\(x\\) satisfying\n\\[\n\\lfloor x \\rfloor \\cdot \\{x\\} = a \\cdo",
+          "test_row_index": 10,
+          "test_prompt_snip": "Let \\(O=(0,0)\\), \\(A=\\left(\\tfrac{1}{2},0\\right)\\), and \\(B=\\left(0,\\tfrac{\\sqrt{3}}{2}\\right)\\) be points in the coordinate plane. Let \\(\\mathcal{F}\\) be the family of segments \\(\\overline{PQ}\\) of u"
+        },
+        {
+          "shingle_decoded": "frac{p}{q}\\), where \\(p\\) and \\(",
+          "d5_row_index": 2678,
+          "d5_prompt_snip": "The number \\(a=\\frac{p}{q}\\), where \\(p\\) and \\(q\\) are relatively prime positive integers, has the property that the sum of all real numbers \\(x\\) satisfying\n\\[\n\\lfloor x \\rfloor \\cdot \\{x\\} = a \\cdo",
+          "test_row_index": 10,
+          "test_prompt_snip": "Let \\(O=(0,0)\\), \\(A=\\left(\\tfrac{1}{2},0\\right)\\), and \\(B=\\left(0,\\tfrac{\\sqrt{3}}{2}\\right)\\) be points in the coordinate plane. Let \\(\\mathcal{F}\\) be the family of segments \\(\\overline{PQ}\\) of u"
+        },
+        {
+          "shingle_decoded": " $m$ and $n$ are relatively prime positive integers.",
+          "d5_row_index": 5945,
+          "d5_prompt_snip": "In triangle $ABC$, $AB=30$ and $AC=18$. The angle bisector of $\\angle A$ intersects $BC$ at point $D$, and point $M$ is the midpoint of $AD$. Let $P$ be the point of the intersection of $AC$ and $BM$.",
+          "test_row_index": 5,
+          "test_prompt_snip": "Let $x,y$ and $z$ be positive real numbers that satisfy the following system of equations:\n\\[\\log_2\\left({x \\over yz}\\right) = {1 \\over 2}\\]\\[\\log_2\\left({y \\over xz}\\right) = {1 \\over 3}\\]\\[\\log_2\\le"
+        },
+        {
+          "shingle_decoded": " label(\"$b$\", b, nw); label(\"$c$\", c",
+          "d5_row_index": 4627,
+          "d5_prompt_snip": "In the diagram below, $\\|\\overrightarrow{OA}\\| = 2,$ $\\|\\overrightarrow{OB}\\| = 2,$ and $\\|\\overrightarrow{OC}\\| = 2.$  Also, $\\tan \\angle AOC = 3$ and $\\angle BOC = 60^\\circ.$\n\n[asy]\nunitsize(2 cm);\n",
+          "test_row_index": 220,
+          "test_prompt_snip": "In quadrilateral $ABCD$, angle $BAD$ and angle $CDA$ are trisected as shown. What is the degree measure of angle $AFD$?\n\n[asy]\nsize(150);\npair A , B, C, D; A = (0,0); B = (2, 4); C = (7,4); D = (7, -2"
+        },
+        {
+          "shingle_decoded": "}\\), where \\(p\\) and \\(q\\) are relatively prime",
+          "d5_row_index": 2678,
+          "d5_prompt_snip": "The number \\(a=\\frac{p}{q}\\), where \\(p\\) and \\(q\\) are relatively prime positive integers, has the property that the sum of all real numbers \\(x\\) satisfying\n\\[\n\\lfloor x \\rfloor \\cdot \\{x\\} = a \\cdo",
+          "test_row_index": 10,
+          "test_prompt_snip": "Let \\(O=(0,0)\\), \\(A=\\left(\\tfrac{1}{2},0\\right)\\), and \\(B=\\left(0,\\tfrac{\\sqrt{3}}{2}\\right)\\) be points in the coordinate plane. Let \\(\\mathcal{F}\\) be the family of segments \\(\\overline{PQ}\\) of u"
+        },
+        {
+          "shingle_decoded": "(\"$b$\", b, nw); label(\"$c$\", c,",
+          "d5_row_index": 4627,
+          "d5_prompt_snip": "In the diagram below, $\\|\\overrightarrow{OA}\\| = 2,$ $\\|\\overrightarrow{OB}\\| = 2,$ and $\\|\\overrightarrow{OC}\\| = 2.$  Also, $\\tan \\angle AOC = 3$ and $\\angle BOC = 60^\\circ.$\n\n[asy]\nunitsize(2 cm);\n",
+          "test_row_index": 220,
+          "test_prompt_snip": "In quadrilateral $ABCD$, angle $BAD$ and angle $CDA$ are trisected as shown. What is the degree measure of angle $AFD$?\n\n[asy]\nsize(150);\npair A , B, C, D; A = (0,0); B = (2, 4); C = (7,4); D = (7, -2"
+        },
+        {
+          "shingle_decoded": ", where $m$ and $n$ are relatively prime positive",
+          "d5_row_index": 5945,
+          "d5_prompt_snip": "In triangle $ABC$, $AB=30$ and $AC=18$. The angle bisector of $\\angle A$ intersects $BC$ at point $D$, and point $M$ is the midpoint of $AD$. Let $P$ be the point of the intersection of $AC$ and $BM$.",
+          "test_row_index": 11,
+          "test_prompt_snip": "Torus $T$ is the surface produced by revolving a circle with radius $3$ around an axis in the plane of the circle that is a distance $6$ from the center of the circle (so like a donut). Let $S$ be a s"
+        },
+        {
+          "shingle_decoded": "_{1 \\leqslant i<j \\leqsl",
+          "d5_row_index": 1986,
+          "d5_prompt_snip": "$2n$ వేర్వేరు పూర్ణాంకాలను $a_{1}, a_{2}, \\cdots, a_{n}$ మరియు $b_{1}, b_{2}, \\cdots, b_{n}$ అనే రెండు సమూహాలుగా విభజించండి. నిరూపించండి:\n$$\nT_{n}=\\sum_{\\substack{1 \\leqslant i \\leqslant n \\\\ 1 \\leqsl",
+          "test_row_index": 361,
+          "test_prompt_snip": "An integer $n \\geqslant 3$ is given. We call an $n$-tuple of real numbers $\\left(x_{1}, x_{2}, \\ldots, x_{n}\\right)$ Shiny if for each permutation $y_{1}, y_{2}, \\ldots, y_{n}$ of these numbers we hav"
+        },
+        {
+          "shingle_decoded": " are positive integers and $b$ is not divisible by the square",
+          "d5_row_index": 9695,
+          "d5_prompt_snip": "Square $ABCD$ has sides of length 2. Points $E$ and $F$ are on $\\overline{BC}$ and $\\overline{CD}$, respectively, so that $\\triangle AEF$ is a right isosceles triangle with $\\angle AEF = 90^\\circ$. A ",
+          "test_row_index": 4,
+          "test_prompt_snip": "The set of points in 3-dimensional coordinate space that lie in the plane $x+y+z=75$ whose coordinates satisfy the inequalities $x-yz<y-zx<z-xy$ forms three disjoint convex regions. Exactly one of tho"
+        },
+        {
+          "shingle_decoded": "1 \\leqslant i \\leqslant n",
+          "d5_row_index": 1986,
+          "d5_prompt_snip": "$2n$ వేర్వేరు పూర్ణాంకాలను $a_{1}, a_{2}, \\cdots, a_{n}$ మరియు $b_{1}, b_{2}, \\cdots, b_{n}$ అనే రెండు సమూహాలుగా విభజించండి. నిరూపించండి:\n$$\nT_{n}=\\sum_{\\substack{1 \\leqslant i \\leqslant n \\\\ 1 \\leqsl",
+          "test_row_index": 357,
+          "test_prompt_snip": "For a sequence $x_{1}, x_{2}, \\ldots, x_{n}$ of real numbers, we define its price as\n\n$$\n\\max _{1 \\leqslant i \\leqslant n}\\left|x_{1}+\\cdots+x_{i}\\right|\n$$\n\nGiven $n$ real numbers, Dave and George wa"
+        },
+        {
+          "shingle_decoded": "{a-\\sqrt{b}}{c}$, where $",
+          "d5_row_index": 9695,
+          "d5_prompt_snip": "Square $ABCD$ has sides of length 2. Points $E$ and $F$ are on $\\overline{BC}$ and $\\overline{CD}$, respectively, so that $\\triangle AEF$ is a right isosceles triangle with $\\angle AEF = 90^\\circ$. A ",
+          "test_row_index": 20,
+          "test_prompt_snip": "The parabola with equation $y=x^{2}-4$ is rotated $60^{\\circ}$ counterclockwise around the origin. The unique point in the fourth quadrant where the original parabola and its image intersect has $y$-c"
+        },
+        {
+          "shingle_decoded": "a_{1}, a_{2}, a_{3}, \\",
+          "d5_row_index": 9177,
+          "d5_prompt_snip": "ஒரு வரிசைக்கு \\(a_{1}, a_{2}, a_{3}, \\ldots\\) என்ற சொற்கள் உள்ளன. முதல் சொல் \\(a_{1}=x\\) மற்றும் மூன்றாவது சொல் \\(a_{3}=y\\) ஆகும். வரிசையின் விதிமுறைகள் முதல் காலத்திற்குப் பிறகு ஒவ்வொரு காலமும் அதற்க",
+          "test_row_index": 418,
+          "test_prompt_snip": "Let $m>1$ be an integer. A sequence $a_{1}, a_{2}, a_{3}, \\ldots$ is defined by $a_{1}=a_{2}=1$, $a_{3}=4$, and for all $n \\geq 4$,\n\n$$\na_{n}=m\\left(a_{n-1}+a_{n-2}\\right)-a_{n-3} .\n$$\n\nDetermine all "
+        },
+        {
+          "shingle_decoded": "frac{1}{a} + \\frac{1}{b",
+          "d5_row_index": 10143,
+          "d5_prompt_snip": "ఇవ్వబడినవి $a > 0$, $b > 0$, మరియు $a^2 + b^2 = 1$.\n1. $\\frac{1}{a} + \\frac{1}{b}$ యొక్క కనీస విలువను కనుగొనండి.\n2. $\\frac{b}{a^3} + \\frac{a}{b^3}$ యొక్క కనీస విలువను కనుగొనండి.\n\nWrite your entire res",
+          "test_row_index": 202,
+          "test_prompt_snip": "Let $a,$ $b,$ $c,$ $d$ be positive real numbers.  Find the minimum value of\n\\[(a + b + c + d) \\left( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} + \\frac{1}{d} \\right).\\]"
+        },
+        {
+          "shingle_decoded": "1}, a_{2}, \\ldots, a_{n",
+          "d5_row_index": 5697,
+          "d5_prompt_snip": "Prove that if for the positive numbers $a_{1}, a_{2}, \\ldots, a_{n}$ (where $n \\geq 3$) the following inequality holds:\n\n$$\n\\left(a_{1}^{2} + a_{2}^{2} + \\ldots + a_{n}^{2}\\right)^{2} > (n-1)\\left(a_{",
+          "test_row_index": 366,
+          "test_prompt_snip": "Kerry has a list of $n$ integers $a_{1}, a_{2}, \\ldots, a_{n}$ satisfying $a_{1} \\leq a_{2} \\leq \\ldots \\leq a_{n}$. Kerry calculates the pairwise sums of all $m=\\frac{1}{2} n(n-1)$ possible pairs of "
+        },
+        {
+          "shingle_decoded": "$ and $n$ are relatively prime positive integers. find $",
+          "d5_row_index": 5945,
+          "d5_prompt_snip": "In triangle $ABC$, $AB=30$ and $AC=18$. The angle bisector of $\\angle A$ intersects $BC$ at point $D$, and point $M$ is the midpoint of $AD$. Let $P$ be the point of the intersection of $AC$ and $BM$.",
+          "test_row_index": 5,
+          "test_prompt_snip": "Let $x,y$ and $z$ be positive real numbers that satisfy the following system of equations:\n\\[\\log_2\\left({x \\over yz}\\right) = {1 \\over 2}\\]\\[\\log_2\\left({y \\over xz}\\right) = {1 \\over 3}\\]\\[\\log_2\\le"
+        },
+        {
+          "shingle_decoded": "1} b_{1} c_{1} d_{1",
+          "d5_row_index": 1564,
+          "d5_prompt_snip": "ఇచ్చిన రేఖాచిత్రంలో, క్యూబ్ \\( A B C D - A_{1} B_{1} C_{1} D_{1} \\) లో, డైహెడ్రల్ కోణం \\( B - A_{1} C - D \\) యొక్క కొలత ఏమిటి?\n\nWrite your entire response, including the reasoning, in Telugu.\n\nYour re",
+          "test_row_index": 352,
+          "test_prompt_snip": "Determine the smallest positive real number $k$ with the following property.\n\nLet $A B C D$ be a convex quadrilateral, and let points $A_{1}, B_{1}, C_{1}$ and $D_{1}$ lie on sides $A B, B C$, $C D$ a"
+        },
+        {
+          "shingle_decoded": "sum_{1 \\leqslant i<j \\leq",
+          "d5_row_index": 1986,
+          "d5_prompt_snip": "$2n$ వేర్వేరు పూర్ణాంకాలను $a_{1}, a_{2}, \\cdots, a_{n}$ మరియు $b_{1}, b_{2}, \\cdots, b_{n}$ అనే రెండు సమూహాలుగా విభజించండి. నిరూపించండి:\n$$\nT_{n}=\\sum_{\\substack{1 \\leqslant i \\leqslant n \\\\ 1 \\leqsl",
+          "test_row_index": 361,
+          "test_prompt_snip": "An integer $n \\geqslant 3$ is given. We call an $n$-tuple of real numbers $\\left(x_{1}, x_{2}, \\ldots, x_{n}\\right)$ Shiny if for each permutation $y_{1}, y_{2}, \\ldots, y_{n}$ of these numbers we hav"
+        },
+        {
+          "shingle_decoded": "abc$ with $\\angle b = 90^\\circ$,",
+          "d5_row_index": 1752,
+          "d5_prompt_snip": "In isosceles right triangle $ABC$ with $\\angle B = 90^\\circ$, $AB=AC=10$. Points $D$ and $E$ are the midpoints of $\\overline{AB}$ and $\\overline{AC}$ respectively. Lines $\\overline{CD}$ and $\\overline",
+          "test_row_index": 182,
+          "test_prompt_snip": "In right triangle $ABC$ with $\\angle B = 90^\\circ$, we have $\\sin A = 2\\cos A$.  What is $\\tan A$?"
+        },
+        {
+          "shingle_decoded": "_{1}, a_{2}, \\ldots, a_{",
+          "d5_row_index": 5697,
+          "d5_prompt_snip": "Prove that if for the positive numbers $a_{1}, a_{2}, \\ldots, a_{n}$ (where $n \\geq 3$) the following inequality holds:\n\n$$\n\\left(a_{1}^{2} + a_{2}^{2} + \\ldots + a_{n}^{2}\\right)^{2} > (n-1)\\left(a_{",
+          "test_row_index": 366,
+          "test_prompt_snip": "Kerry has a list of $n$ integers $a_{1}, a_{2}, \\ldots, a_{n}$ satisfying $a_{1} \\leq a_{2} \\leq \\ldots \\leq a_{n}$. Kerry calculates the pairwise sums of all $m=\\frac{1}{2} n(n-1)$ possible pairs of "
+        },
+        {
+          "shingle_decoded": "1}, a_{2}, a_{3}, \\ldots",
+          "d5_row_index": 9177,
+          "d5_prompt_snip": "ஒரு வரிசைக்கு \\(a_{1}, a_{2}, a_{3}, \\ldots\\) என்ற சொற்கள் உள்ளன. முதல் சொல் \\(a_{1}=x\\) மற்றும் மூன்றாவது சொல் \\(a_{3}=y\\) ஆகும். வரிசையின் விதிமுறைகள் முதல் காலத்திற்குப் பிறகு ஒவ்வொரு காலமும் அதற்க",
+          "test_row_index": 418,
+          "test_prompt_snip": "Let $m>1$ be an integer. A sequence $a_{1}, a_{2}, a_{3}, \\ldots$ is defined by $a_{1}=a_{2}=1$, $a_{3}=4$, and for all $n \\geq 4$,\n\n$$\na_{n}=m\\left(a_{n-1}+a_{n-2}\\right)-a_{n-3} .\n$$\n\nDetermine all "
+        },
+        {
+          "shingle_decoded": " integers and $b$ is not divisible by the square of any",
+          "d5_row_index": 9695,
+          "d5_prompt_snip": "Square $ABCD$ has sides of length 2. Points $E$ and $F$ are on $\\overline{BC}$ and $\\overline{CD}$, respectively, so that $\\triangle AEF$ is a right isosceles triangle with $\\angle AEF = 90^\\circ$. A ",
+          "test_row_index": 4,
+          "test_prompt_snip": "The set of points in 3-dimensional coordinate space that lie in the plane $x+y+z=75$ whose coordinates satisfy the inequalities $x-yz<y-zx<z-xy$ forms three disjoint convex regions. Exactly one of tho"
+        },
+        {
+          "shingle_decoded": " positive integers and $b$ is not divisible by the square of",
+          "d5_row_index": 9695,
+          "d5_prompt_snip": "Square $ABCD$ has sides of length 2. Points $E$ and $F$ are on $\\overline{BC}$ and $\\overline{CD}$, respectively, so that $\\triangle AEF$ is a right isosceles triangle with $\\angle AEF = 90^\\circ$. A ",
+          "test_row_index": 4,
+          "test_prompt_snip": "The set of points in 3-dimensional coordinate space that lie in the plane $x+y+z=75$ whose coordinates satisfy the inequalities $x-yz<y-zx<z-xy$ forms three disjoint convex regions. Exactly one of tho"
+        },
+        {
+          "shingle_decoded": " $b$ is not divisible by the square of any prime.",
+          "d5_row_index": 9695,
+          "d5_prompt_snip": "Square $ABCD$ has sides of length 2. Points $E$ and $F$ are on $\\overline{BC}$ and $\\overline{CD}$, respectively, so that $\\triangle AEF$ is a right isosceles triangle with $\\angle AEF = 90^\\circ$. A ",
+          "test_row_index": 4,
+          "test_prompt_snip": "The set of points in 3-dimensional coordinate space that lie in the plane $x+y+z=75$ whose coordinates satisfy the inequalities $x-yz<y-zx<z-xy$ forms three disjoint convex regions. Exactly one of tho"
+        },
+        {
+          "shingle_decoded": " [asy] unitsize(2 cm); pair a, b",
+          "d5_row_index": 4627,
+          "d5_prompt_snip": "In the diagram below, $\\|\\overrightarrow{OA}\\| = 2,$ $\\|\\overrightarrow{OB}\\| = 2,$ and $\\|\\overrightarrow{OC}\\| = 2.$  Also, $\\tan \\angle AOC = 3$ and $\\angle BOC = 60^\\circ.$\n\n[asy]\nunitsize(2 cm);\n",
+          "test_row_index": 183,
+          "test_prompt_snip": "Two runners, $A$ and $B,$ start at a point $O$ on a linear track, and start running in the same direction.  Runner $B$ runs three times as fast as runner $A.$  An observer stands at point $P$ so that "
+        },
+        {
+          "shingle_decoded": " and $n$ are relatively prime positive integers. find $m",
+          "d5_row_index": 5945,
+          "d5_prompt_snip": "In triangle $ABC$, $AB=30$ and $AC=18$. The angle bisector of $\\angle A$ intersects $BC$ at point $D$, and point $M$ is the midpoint of $AD$. Let $P$ be the point of the intersection of $AC$ and $BM$.",
+          "test_row_index": 5,
+          "test_prompt_snip": "Let $x,y$ and $z$ be positive real numbers that satisfy the following system of equations:\n\\[\\log_2\\left({x \\over yz}\\right) = {1 \\over 2}\\]\\[\\log_2\\left({y \\over xz}\\right) = {1 \\over 3}\\]\\[\\log_2\\le"
+        }
+      ]
+    },
+    "GSM8K-Hi": {
+      "test_rows": 1319,
+      "d5_unique_hashes": 16054,
+      "test_unique_hashes": 1319,
+      "hash_overlap_count": 0,
+      "ngram_overlap_shingles_count": 5973,
+      "test_rows_with_any_13gram_match": 1189,
+      "d5_rows_with_any_13gram_match": 1551,
+      "hash_offenders_sample": [],
+      "ngram_offenders_sample": [
+        {
+          "shingle_decoded": "ितनी किताबें ह�",
+          "d5_row_index": 2144,
+          "d5_prompt_snip": "टिम के पास 44 किताबें हैं, सैम के पास 52 किताबें हैं, और एलिस के पास 38 किताबें हैं। उनके पास एक साथ कितनी किताबें हैं?\n\nWrite your entire response, including the reasoning, in Hindi.",
+          "test_row_index": 673,
+          "test_prompt_snip": "जैनी के पास सैली की तुलना में दुगुनी से 3 अधिक किताबें हैं। यदि जैनी के पास 21 किताबें हैं, तो सैली के पास कितनी किताबें हैं?"
+        },
+        {
+          "shingle_decoded": "2 घंटे लगते ह�",
+          "d5_row_index": 9882,
+          "d5_prompt_snip": "पाइप ए एक टंकी को 16 घंटे में भर सकता है और पाइप बी इसे कुछ घंटों में भर सकता है। यदि दोनों पाइपों को खाली टैंक में खोला जाता है, तो टैंक के 5/4 को भरने में 12.000000000000002 घंटे लगते हैं। पाइप बी क",
+          "test_row_index": 519,
+          "test_prompt_snip": "रॉयस को एक घर की छत लगाने में रॉब से दोगुने मिनट से 40 मिनट अधिक लगते हैं। यदि रॉब को 2 घंटे लगते हैं, तो रॉयस को कितने मिनट लगते हैं?"
+        },
+        {
+          "shingle_decoded": "ैं। कितने लोग",
+          "d5_row_index": 10068,
+          "d5_prompt_snip": "प्राचीन चीनी लोगों ने अपने उत्पादन और जीवन में कई दिलचस्प गणितीय समस्याओं की खोज की। उनमें से, \"सुंजी सुआनजिंग\" में एक समस्या है: \"आज, तीन लोग एक गाड़ी साझा करते हैं, दो डिब्बे खाली छोड़ देते हैं; दो ",
+          "test_row_index": 718,
+          "test_prompt_snip": "100 लोग Google में नौकरी के लिए आवेदन करते हैं। आवेदन करने वाले लोगों में से केवल 30% को ही साक्षात्कार मिलता है। साक्षात्कार पाने वाले लोगों में से 20% को नौकरी का प्रस्ताव मिलता है। जिन लोगों को नौक"
+        },
+        {
+          "shingle_decoded": "ित रहने के लिए",
+          "d5_row_index": 679,
+          "d5_prompt_snip": "इस पैराग्राफ के आधार पर, ब्रियोनी का क्या मतलब है जब वह निष्कर्ष पर कहती है: \"\" मुझे लगता है कि यह कमजोरी या चोरी नहीं है, लेकिन दयालुता का एक अंतिम कार्य है, गुमनामी और निराशा के खिलाफ एक स्टैंड, मेर",
+          "test_row_index": 191,
+          "test_prompt_snip": "बत्तखों को जीवित रहने के लिए हर हफ़्ते 3.5 पाउंड कीड़े खाने की ज़रूरत होती है। अगर झुंड में दस बत्तखें हैं, तो उन्हें प्रतिदिन कितने पाउंड कीड़े खाने की ज़रूरत होगी?"
+        },
+        {
+          "shingle_decoded": "े का फैसला करत",
+          "d5_row_index": 7509,
+          "d5_prompt_snip": "एक पार्क का नक्शा जहाँ डेव, एमिली और फियोना हैं, कार्टेशियन तल द्वारा चित्रित किया जा सकता है। डेव $(8, -15)$ पर स्थित है और एमिली $(4, 18)$ पर है। वे अपने स्थानों के बीच के मध्य बिंदु पर मिलने का फैस",
+          "test_row_index": 65,
+          "test_prompt_snip": "जिम 2 घंटे टीवी देखने में बिताता है और फिर बिस्तर पर जाने का फैसला करता है और आधे समय तक पढ़ता है। वह ऐसा सप्ताह में 3 बार करता है। 4 सप्ताह में वह टीवी और पढ़ने पर कितने घंटे बिताता है?"
+        },
+        {
+          "shingle_decoded": "ूना लेने के ल",
+          "d5_row_index": 13482,
+          "d5_prompt_snip": "एक ट्रैक एंड फील्ड टीम में 48 पुरुष खिलाड़ी और 36 महिला खिलाड़ी होती हैं। यदि स्तरीकृत नमूने का उपयोग सभी खिलाड़ियों में से 21 व्यक्तियों का नमूना लेने के लिए किया जाता है, तो चुने गए पुरुष खिलाड़ियों",
+          "test_row_index": 125,
+          "test_prompt_snip": "जूलिया अपने घर पर डिनर पार्टी की तैयारी कर रही थी, जहाँ वह स्टू परोसने वाली थी। उसने देखा कि उसके पास प्लास्टिक के चम्मच खत्म हो गए हैं, इसलिए उसने चम्मचों का एक नया पैकेट खरीदा। बाद में, उसके पति ने "
+        },
+        {
+          "shingle_decoded": " लिए पर्याप्त स",
+          "d5_row_index": 242,
+          "d5_prompt_snip": "लेख: एक युवा पेड़ को प्रत्यारोपित करते समय, छोटी निचली लटकती शाखाओं को काटने के लिए हाथ की छंटाई की एक जोड़ी का उपयोग करें। युवा पेड़ों की कटाई करने से जड़ों को मजबूती मिलती है और पेड़ के मुकुट या शीर",
+          "test_row_index": 383,
+          "test_prompt_snip": "मिली ने नींबू पानी की दुकान खोलने का फैसला किया। वह नींबू पानी के 3 घड़े बनाने के लिए पर्याप्त सामान खरीदने के लिए $18 खर्च करती है। प्रत्येक घड़े में 12 कप नींबू पानी होता है। वह प्रत्येक कप नींबू पा"
+        },
+        {
+          "shingle_decoded": " छोड़ दिया ह�",
+          "d5_row_index": 8832,
+          "d5_prompt_snip": "किस अमेरिकी राष्ट्रपति ने फिर से चुने जाने के लिए व्हाइट हाउस छोड़ दिया है?\n\nWrite your entire response, including the reasoning, in Hindi.",
+          "test_row_index": 1285,
+          "test_prompt_snip": "मामू के देश में हाल ही में आई बाढ़ ने कई परिवारों को भोजन या आश्रय के बिना छोड़ दिया है। मदद करने के लिए, मामू ने प्रभावित परिवारों को 1,360 भोजन वितरित करने के लिए स्वेच्छा से काम किया है। उसने शुक्र"
+        },
+        {
+          "shingle_decoded": "ास 21 किताबें ह",
+          "d5_row_index": 2386,
+          "d5_prompt_snip": "कीथ के पास कुछ किताबें हैं। जेसन के पास 21 किताबें हैं। उनके पास एक साथ 41 किताबें हैं। कीथ के पास कितनी किताबें हैं?\n\nWrite your entire response, including the reasoning, in Hindi.\n\nYour response sho",
+          "test_row_index": 673,
+          "test_prompt_snip": "जैनी के पास सैली की तुलना में दुगुनी से 3 अधिक किताबें हैं। यदि जैनी के पास 21 किताबें हैं, तो सैली के पास कितनी किताबें हैं?"
+        },
+        {
+          "shingle_decoded": " बराबर आकार के",
+          "d5_row_index": 8142,
+          "d5_prompt_snip": "रॉयल हाई स्कूल के 900 छात्रों को दोपहर के भोजन के लिए बराबर आकार के चार समूहों में विभाजित किया गया है। प्रत्येक समूह अलग-अलग समय पर भोजन करता है। एक कंप्यूटर यादृच्छिक रूप से प्रत्येक छात्र को चार दो",
+          "test_row_index": 749,
+          "test_prompt_snip": "एक स्कूल गतिविधि में, पचास-चार छात्रों को बराबर आकार के छह समूहों में विभाजित किया जाना है। यदि गतिविधि के लिए 12 समूहों की आवश्यकता है, तो कितने और समूह बनाने की आवश्यकता होगी?"
+        },
+        {
+          "shingle_decoded": "े वर्ष की शुरु",
+          "d5_row_index": 15520,
+          "d5_prompt_snip": "एक शॉपिंग मॉल ने वर्ष की शुरुआत में प्रत्येक 25 डॉलर युआन की कीमत पर सामान का एक जत्था खरीदा। जब माल की बिक्री कीमत 40 डॉलर युआन थी, तो मार्च में 256 डॉलर की वस्तुएं बेची गईं। अप्रैल और मई में वस्तुओं",
+          "test_row_index": 471,
+          "test_prompt_snip": "मारिसा की कक्षा में 30 छात्र हैं। प्रत्येक छात्र ने वर्ष की शुरुआत 10 पेंसिलों से की थी। दो महीने बाद, कक्षा में कुल पेंसिलों में से 1/5 पेंसिलें इस्तेमाल हो गईं। वर्ष के अंत में, शेष पेंसिलों में से "
+        },
+        {
+          "shingle_decoded": " और चौड़ाई ",
+          "d5_row_index": 11913,
+          "d5_prompt_snip": "जैसा कि चित्र में दिखाया गया है, एक बड़े आयत के अंदर चार वर्ग हैं जिनकी लंबाई 19 सेमी और चौड़ाई 11 सेमी है। छोटे आयत (आकृति में छायांकित भाग) का क्षेत्रफल क्या है जो वर्ग सेंटीमीटर में वर्गों से ढका न",
+          "test_row_index": 1039,
+          "test_prompt_snip": "जिम अपने किंग साइज़ बेड के लिए कम्फ़र्टर बना रहा है। उसे कपड़े के दो टुकड़े चाहिए जो बेड से 2 फ़ीट लंबे और 2 फ़ीट चौड़े हों, जिसकी लंबाई 6 फ़ीट और चौड़ाई 8 फ़ीट है। जिम को कितने वर्ग फ़ीट कपड़ा खरीदने"
+        },
+        {
+          "shingle_decoded": "ने के तुरंत बा�",
+          "d5_row_index": 4575,
+          "d5_prompt_snip": "खेल शुरू करते समय, आप अपने वायरस के लिए कुछ उन्नयन चुन सकेंगे। आप यहाँ क्या चुनते हैं इस पर बहुत बड़ा प्रभाव पड़ेगा कि खेल कैसे खेलता है, इसलिए बुद्धिमानी से चुनें। इस खेल को आसान बनाने के लिए कुछ सुझ",
+          "test_row_index": 1077,
+          "test_prompt_snip": "पॉल रेलवे स्टेशन पर है और अपनी ट्रेन का इंतज़ार कर रहा है। उसे नहीं पता कि उसे कितनी देर तक इंतज़ार करना होगा, लेकिन वह जानता है कि स्टेशन पर आने वाली चौथी ट्रेन ही वह ट्रेन है जिस पर उसे चढ़ना है। पह"
+        },
+        {
+          "shingle_decoded": "िवार के लिए एक",
+          "d5_row_index": 11842,
+          "d5_prompt_snip": "चार लोगों के परिवार के लिए एक यात्रा कार्यक्रम बनाएं।\n\nWrite your entire response, including the reasoning, in Hindi.\n\nAnswer with around 6 sentences.",
+          "test_row_index": 492,
+          "test_prompt_snip": "सैली एक छोटा पिज़्ज़ा 8 डॉलर में खरीदती है और एक परिवार के लिए एक पिज़्ज़ा खरीदती है जिसकी कीमत छोटे पिज़्ज़ा से 3 गुना ज़्यादा है। उसने कुल कितना खर्च किया?"
+        },
+        {
+          "shingle_decoded": "�िल्लियाँ हैं",
+          "d5_row_index": 13412,
+          "d5_prompt_snip": "बॉब अपने पालतू जानवरों को खिलाने की कोशिश कर रहा है। वह अपने पालतू जानवरों को इस प्रकार खिलाता हैः-किसी भी कुत्ते को किसी भी अन्य कुत्ते की तुलना में अधिक भोजन नहीं मिलता है-किसी भी बिल्ली को किसी भी ",
+          "test_row_index": 94,
+          "test_prompt_snip": "किसी मोहल्ले में पालतू खरगोशों की संख्या, पालतू कुत्तों और बिल्लियों की संयुक्त संख्या से बारह कम है। यदि प्रत्येक कुत्ते के लिए दो बिल्लियाँ हैं, और कुत्तों की संख्या 60 है, तो मोहल्ले में कुल कितने "
+        },
+        {
+          "shingle_decoded": "ा एक चौथाई हि�",
+          "d5_row_index": 5447,
+          "d5_prompt_snip": "कार्लोस ने एक पूरी पाई का 60% डॉलर लिया। मारिया ने शेष का एक चौथाई हिस्सा लिया। पूरी पाई का कौन सा हिस्सा बचा था?\n$\\textbf {(A)} \\20\\% \\qquad \\textbf {(B)}\\25\\% \\qquad\\textbf {(C)}\\30\\% \\qquad\\textbf ",
+          "test_row_index": 1072,
+          "test_prompt_snip": "मैगी ने अपने पैसे का एक चौथाई हिस्सा खर्च कर दिया, जबकि रीज़ा ने अपने पैसे का एक तिहाई हिस्सा खर्च कर दिया। उन दोनों के पास 60 डॉलर बचे। उन दोनों के पास अब कितना पैसा बचा है?"
+        },
+        {
+          "shingle_decoded": "ाल गेंद की कीमत",
+          "d5_row_index": 10462,
+          "d5_prompt_snip": "एक थैले में 4 डॉलर की अलग-अलग लाल गेंदें और 6 डॉलर की अलग-अलग सफेद गेंदें होती हैं।  \n$(1) $यदि थैले से $4 $गेंदें यादृच्छिक रूप से चुनी जाती हैं, तो गेंदों का चयन करने के कितने तरीके हैं जैसे कि लाल ",
+          "test_row_index": 1111,
+          "test_prompt_snip": "स्टोर में अभी 3 लाल गेंदें, 11 नीली गेंदें और 25 हरी गेंदें हैं। लाल गेंद की कीमत $9, नीली गेंद की कीमत $5 और हरी गेंद की कीमत $3 है। सभी गेंदें बिक जाने के बाद स्टोर को कितना पैसा मिलेगा?"
+        },
+        {
+          "shingle_decoded": "ितरित करने के ल",
+          "d5_row_index": 14330,
+          "d5_prompt_snip": "जैक और रोज़ स्कूल के बाद कुत्ते के साथ चलने का व्यवसाय शुरू करना चाहते हैं। उन्होंने अपने पड़ोस के चारों ओर वितरित करने के लिए 1,236 यात्री बनाए। जैक ने 120 फ़्लायर दिए जबकि रोज़ ने 320 फ़्लायर दिए। क",
+          "test_row_index": 1285,
+          "test_prompt_snip": "मामू के देश में हाल ही में आई बाढ़ ने कई परिवारों को भोजन या आश्रय के बिना छोड़ दिया है। मदद करने के लिए, मामू ने प्रभावित परिवारों को 1,360 भोजन वितरित करने के लिए स्वेच्छा से काम किया है। उसने शुक्र"
+        },
+        {
+          "shingle_decoded": " बच्चों के लिए",
+          "d5_row_index": 3426,
+          "d5_prompt_snip": "रोआल्ड डाहल की लोकप्रिय बाल पुस्तकों के नाम लिखिए।\n\nरोआल्ड डाहल[a] (13 सितंबर 1916 - 23 नवंबर 1990) बच्चों के साहित्य और लघु कथाओं के एक ब्रिटिश लोकप्रिय लेखक, एक कवि और युद्धकालीन सेनानायक थे।[1][2] ",
+          "test_row_index": 148,
+          "test_prompt_snip": "ब्रिटनी और उसकी माँ संग्रहालय जाती हैं। प्रवेश शुल्क वयस्कों के लिए $12 और बच्चों के लिए $10 है। ब्रिटनी की माँ कैशियर को 1 बच्चे के टिकट और 1 वयस्क टिकट के लिए पैसे देती है। अगर उसे बदले में $8 मिले,"
+        },
+        {
+          "shingle_decoded": "्रत्येक के लिए ",
+          "d5_row_index": 5852,
+          "d5_prompt_snip": "पर्वतारोहण प्रतियोगिता में भाग लेने वाले 172 छात्रों में से 45 उन्नत पर्वतारोही, 70 मध्यवर्ती पर्वतारोही और 57 शुरुआती हैं। उन्नत पर्वतारोहियों के पास प्रत्येक के लिए 80 अनुभव अंक होते हैं, मध्यवर्ती ",
+          "test_row_index": 117,
+          "test_prompt_snip": "जॉन अपने 3 बच्चों में से प्रत्येक के लिए 2 जोड़ी जूते खरीदता है। प्रत्येक की कीमत 60 डॉलर है। उसने कितने पैसे चुकाए?"
+        },
+        {
+          "shingle_decoded": "�ुक्रवार और शन",
+          "d5_row_index": 3012,
+          "d5_prompt_snip": "निम्नलिखित का सारांश दीजिए: पाम संडे ईस्टर से ठीक एक सप्ताह पहले होता है। पाम रविवार को येरुसालेम में मसीह के प्रवेश का उत्सव मनाया जाता है। यह पवित्र सप्ताह की शुरुआत भी है। पूरे सप्ताह को अक्सर \"पवि",
+          "test_row_index": 926,
+          "test_prompt_snip": "कोल्बी को फ़िल्में देखना बहुत पसंद है और हर महीने उसके माता-पिता उसे फ़िल्में देखने के लिए 150 डॉलर देते हैं। शुक्रवार और शनिवार के लिए टिकट की कीमत 10 डॉलर है। किसी भी अन्य दिन के लिए टिकट की कीमत 7 "
+        },
+        {
+          "shingle_decoded": " उपयोग करने का प",
+          "d5_row_index": 10547,
+          "d5_prompt_snip": "यदि आपने अपने बाड़ को सिरका या डिटर्जेंट से साफ किया है और यह अभी भी गंदा दिखता है, तो आपको एक विशेष सफाई विलायक की कोशिश करने की आवश्यकता हो सकती है। कुछ विलायक विनाइल बाड़ से गंदगी और गंदगी को हटाने",
+          "test_row_index": 1176,
+          "test_prompt_snip": "एक शिक्षक अपने छात्रों के लिए चॉकबोर्ड पर गणित के समीकरण लिखने के लिए 5 इंच के चाक का उपयोग करता है। शिक्षक चाक को बचाना पसंद करता है, इसलिए वह हर दिन केवल 20% चाक का उपयोग करने का प्रयास करता है। चूँ"
+        },
+        {
+          "shingle_decoded": " बनाने के लिए म",
+          "d5_row_index": 5265,
+          "d5_prompt_snip": "एक नया वाक्य बनाने के लिए मोटे अक्षरों वाले शब्दों को समानार्थी शब्दों से बदलें:\n\nरास्ता कच्चा और ऊबड़-खाबड़ था।\n\nWrite your entire response, including the reasoning, in Hindi.\n\nFinish your response w",
+          "test_row_index": 362,
+          "test_prompt_snip": "मार्क कस्टम डॉग बेड बनाता है। रॉटवीलर के लिए एक बेड में 8 पाउंड स्टफिंग लगती है, चिहुआहुआ के लिए एक बेड में 2 पाउंड स्टफिंग लगती है, और कोली के लिए एक बेड में पहले दो तरह के बेड के बीच की औसत मात्रा म"
+        },
+        {
+          "shingle_decoded": "3 महीने में अपन",
+          "d5_row_index": 9737,
+          "d5_prompt_snip": "एक क्रिस्टल, अपने निर्माण चरण के दौरान, समान रूप से अपने द्रव्यमान को बढ़ाता है। दो क्रिस्टल के गठन को देखते हुए, यह ध्यान दिया गया कि पहले वाले ने 3 महीने में अपने द्रव्यमान में उतनी वृद्धि की जितनी ",
+          "test_row_index": 145,
+          "test_prompt_snip": "जॉन के पास 10 हेक्टेयर अनानास का खेत है। प्रति हेक्टेयर 100 अनानास हैं। जॉन हर 3 महीने में अपने अनानास की कटाई कर सकता है। जॉन एक साल में कितने अनानास की कटाई कर सकता है?"
+        },
+        {
+          "shingle_decoded": "र जाते हैं। उ",
+          "d5_row_index": 5223,
+          "d5_prompt_snip": "फ्रैक्सिनस: फ्रैक्सिनस, अंग्रेजी नाम ऐश, ओलिव और लिलाक परिवार, ओलियेसी में फूलों के पौधों का एक जीनस है।  इसमें आम तौर पर मध्यम से बड़े पेड़ों की 45-65 प्रजातियां होती हैं, जो ज्यादातर पर्णपाती होती ह",
+          "test_row_index": 192,
+          "test_prompt_snip": "टॉम हर साल 10 पेड़ लगाता है। हर साल वह 2 पेड़ भी काटता है। वह 50 पेड़ों से शुरुआत करता है। 10 साल बाद 30% पेड़ मर जाते हैं। उसके पास कितने पेड़ बचे हैं?"
+        },
+        {
+          "shingle_decoded": "े कितने पैकेट �",
+          "d5_row_index": 13462,
+          "d5_prompt_snip": "रॉबिन और लुसी ने अधिक घरों को कवर करने और अधिक कुकीज़ बेचने के लिए बुधवार को कई स्थानों पर जाने का फैसला किया। उन्होंने 3 पड़ोस और 2 स्थानीय उद्यानों का दौरा किया। पहले पड़ोस में, रॉबिन ने कुकीज़ के 1",
+          "test_row_index": 730,
+          "test_prompt_snip": "पार्कर एक दिन में 4 च्युइंग गम चबाता है। एक पैकेट च्युइंग गम में 15 च्युइंग गम होते हैं। 30 दिन तक चलने के लिए उसे कितने पैकेट च्युइंग गम की ज़रूरत होगी?"
+        },
+        {
+          "shingle_decoded": "सला करता है। व",
+          "d5_row_index": 15512,
+          "d5_prompt_snip": "बॉब अपनी संपत्ति पर एक सब्जी का बगीचा लगाने जा रहा है, जो एक ढलान पर स्थित है। यह उसकी भूमि के पिछले कोनों में से एक में होने जा रहा है, और वह ढलान को समायोजित करने और अपनी सब्जियों के लिए धूप का अधिक",
+          "test_row_index": 774,
+          "test_prompt_snip": "जैक घर से 150 मील दूर एक संग्रहालय में जाने का फैसला करता है। वह वहां और वापस 75 मील प्रति घंटे की रफ़्तार से गाड़ी चलाता है। वह संग्रहालय में 6 घंटे बिताता है। वह घर से कितने समय के लिए बाहर रहता है?"
+        },
+        {
+          "shingle_decoded": "ें प्रत्येक डिब",
+          "d5_row_index": 13107,
+          "d5_prompt_snip": "बेकरी ने 95 मफिन बनाए। उन्हें प्रत्येक डिब्बे में एक निश्चित संख्या में मफिन के साथ डिब्बों में पैक किया जाएगा। यदि केवल 10 उपलब्ध डिब्बे हैं, तो भी उन्हें सभी मफिन को पैक करने के लिए 9 डिब्बों की आवश",
+          "test_row_index": 498,
+          "test_prompt_snip": "ब्रायन और एश्ले ग्रीक ऑरेंज पाई बनाते हैं। एश्ले ने पाँच डिब्बे लाए जिनमें प्रत्येक डिब्बे में दस संतरे थे, जबकि ब्रायन ने एश्ले से 20 संतरे ज़्यादा लाए। अगर एक ग्रीक ऑरेंज पाई के लिए तीन संतरे चाहिए,"
+        },
+        {
+          "shingle_decoded": "� की आवश्यकता ह",
+          "d5_row_index": 6390,
+          "d5_prompt_snip": "इस लेख का सारांश एक वाक्य में दीजिए। समन्वय संयोजन वाक्य के भीतर संबंध के रूप में कार्य करते हैं। अंग्रेजी में समन्वय संयोजन For, And, Nor, But, Or, Yet, So होते हैं। एक स्वतंत्र खंड एक वाक्य का वह भा",
+          "test_row_index": 1205,
+          "test_prompt_snip": "बर्नी के पास 4 कुत्ते हैं। उनमें से प्रत्येक को प्रतिदिन एक निश्चित मात्रा में व्यायाम की आवश्यकता होती है। पहले कुत्ते को 1 मील चलने की आवश्यकता है। दूसरे कुत्ते को 4 मील चलने की आवश्यकता है। तीसरे क"
+        },
+        {
+          "shingle_decoded": "2 डॉलर प्रति कि�",
+          "d5_row_index": 415,
+          "d5_prompt_snip": "पीटर 500 डॉलर बाजार में ले गया। उन्होंने 2 डॉलर प्रति किलो के हिसाब से 6 किलो आलू, प्रति किलो के हिसाब से 9 किलो टमाटर, 4 डॉलर प्रति किलो के हिसाब से 5 किलो खीरे और 5 डॉलर प्रति किलो के हिसाब से 3 किल",
+          "test_row_index": 685,
+          "test_prompt_snip": "कैथरीन किराने की दुकान पर जाती है। वह 4 डॉलर में 1 किलो सेब, 2 डॉलर प्रति किलो में 2 किलो केले और 3 डॉलर प्रति किलो में 2 किलो संतरे खरीदती है। वह कुल कितने डॉलर का भुगतान करती है?"
+        },
+        {
+          "shingle_decoded": " चाहते हैं, ज",
+          "d5_row_index": 6897,
+          "d5_prompt_snip": "निम्नलिखित लेख का एक वाक्य में वर्णन कीजिए:  एक डेक को रगड़ना, खिलाड़ियों को कार्ड बांटना, और पॉट का ट्रैक रखना ऐसे कौशल हैं जिन्हें आप बार-बार करके हासिल करते हैं। अपनी सटीकता और हाथ की चालाकी में सु",
+          "test_row_index": 1035,
+          "test_prompt_snip": "रिचर्ड एक वीडियो बनाना चाहते हैं जिसे वे ऑनलाइन शेयर करना चाहते हैं, जिसमें वे एक विज्ञान प्रयोग करते हैं जिसमें एक खास ब्रांड की कैंडी डालने के बाद डाइट सोडा का फव्वारा बनता है। रिचर्ड का ड्राइववे 24"
+        },
+        {
+          "shingle_decoded": " डालता है और �",
+          "d5_row_index": 332,
+          "d5_prompt_snip": "यदि ध्वजस्तंभ 90 फुट लंबा छाया डालता है और उसी समय 15 फुट का पेड़ 30 फुट लंबा छाया डालता है, तो ध्वजस्तंभ की ऊँचाई कितनी होगी?\n\nWrite your entire response, including the reasoning, in Hindi.",
+          "test_row_index": 1137,
+          "test_prompt_snip": "डोनी तभी पानी पी सकता है जब उसका तापमान कम से कम 40 डिग्री हो। उसके पास पानी के दो मग हैं। एक मग का तापमान 33 डिग्री है, जबकि दूसरे मग का तापमान अज्ञात है। अगर वह 33 डिग्री वाले मग से 4 औंस पानी अपनी "
+        },
+        {
+          "shingle_decoded": " तुलना में दोग",
+          "d5_row_index": 2193,
+          "d5_prompt_snip": "स्कूल बैंड एक प्रतियोगिता में जा रहा है। पाँच सदस्य बांसुरी बजाते हैं। तीन गुना अधिक सदस्य होते हैं जो तुरह बजाते हैं। ट्रम्पेटर्स की तुलना में कुछ कम ट्रॉम्बोन वादक हैं, और ट्रॉम्बोन वादकों की तुलना ",
+          "test_row_index": 47,
+          "test_prompt_snip": "जॉन ने नीली टाई की तुलना में दोगुनी लाल टाई खरीदी। लाल टाई की कीमत नीली टाई से 50% ज़्यादा थी। उसने नीली टाई पर $200 खर्च किए, जिनकी कीमत $40 थी। उसने टाई पर कितना खर्च किया?"
+        },
+        {
+          "shingle_decoded": "े कितने बॉक्स",
+          "d5_row_index": 13571,
+          "d5_prompt_snip": "मार्क और एन को एक क्लब परियोजना के लिए बेचने के लिए कुकीज़ के एन बॉक्स आवंटित किए गए थे। मार्क ने कुछ बक्से n से कम बेचे और एन ने 2 बक्से n से कम बेचे। यदि मार्क और एन प्रत्येक ने कुकीज़ का कम से कम ए",
+          "test_row_index": 25,
+          "test_prompt_snip": "मैरी ने एक चिकन मील जिसकी कीमत $12 है, 5 पैकेट दूध जिसकी कीमत $3 है, 4 सेब जिसकी कीमत $1.50 है, और कुछ बॉक्स पिज़्ज़ा मंगवाया। मैरी ने कुल $50 का भुगतान किया। यदि प्रत्येक बॉक्स की कीमत $8.50 है, तो म"
+        },
+        {
+          "shingle_decoded": ", और इसी तरह �",
+          "d5_row_index": 7843,
+          "d5_prompt_snip": "जमीन पर, तीन बिंदु हैंः\\(A\\),\\(B\\), और\\(C\\)। एक मेंढक जमीन पर बिंदु (पी) पर होता है, जो बिंदु (सी) से 0.27 मीटर दूर होता है। मेंढक की पहली छलांग बिंदु के संबंध में सममित बिंदु से सममित कूद है। दूसरी छ",
+          "test_row_index": 547,
+          "test_prompt_snip": "अली के मृतक सहकर्मी के परिवारों और रिश्तेदारों से संपर्क करने के लिए फ़ोन ट्री का उपयोग किया जाता है। अली ने 3 परिवारों को कॉल करने का फैसला किया। फिर प्रत्येक परिवार 3 अन्य परिवारों को कॉल करता है, औ"
+        },
+        {
+          "shingle_decoded": " जोड़ सकती है",
+          "d5_row_index": 15833,
+          "d5_prompt_snip": "एलिस के पास कुछ 5 सेंट डाक टिकट और कुछ 7 सेंट डाक टिकट हैं। डाक टिकटों की सबसे कम संख्या क्या है जिसे वह जोड़ सकती है ताकि डाक टिकटों का मूल्य 50 सेंट हो?\n\nWrite your entire response, including the re",
+          "test_row_index": 228,
+          "test_prompt_snip": "कलिंडा अपनी माँ के साथ 360 टुकड़ों वाली पहेली पर काम कर रही है। कलिंडा आम तौर पर एक मिनट में 4 टुकड़े जोड़ सकती है। उसकी माँ आम तौर पर कलिंडा के मुक़ाबले आधे टुकड़े प्रति मिनट जोड़ सकती है। इस पहेली क"
+        },
+        {
+          "shingle_decoded": "ने जन्मदिन के �",
+          "d5_row_index": 4163,
+          "d5_prompt_snip": "जेरी अपने जन्मदिन के लिए मिले पैसे को गिन रहा था। अपनी चाची से उन्हें $9. From his uncle he received $ 9 प्राप्त हुआ। उनके सबसे अच्छे दोस्तों ने उन्हें $22, $ 23 और $22 and $ 22 दिए। और उसकी बहन ने उस",
+          "test_row_index": 81,
+          "test_prompt_snip": "चार्ली के पास 10 स्टिकर थे। उसने मॉल में एक स्टोर से 21 स्टिकर खरीदे और अपने जन्मदिन के लिए 23 स्टिकर खरीदे। फिर चार्ली ने 9 स्टिकर अपनी बहन को दे दिए और 28 का इस्तेमाल ग्रीटिंग कार्ड सजाने में किया। "
+        },
+        {
+          "shingle_decoded": " प्रत्येक छात्र �",
+          "d5_row_index": 13842,
+          "d5_prompt_snip": "एक निश्चित स्कूल में, ग्रेड 8 की कक्षा 1 के दस छात्रों ने एक फ्री-थ्रो शूटिंग टेस्ट दिया, जिसमें प्रत्येक छात्र ने छह शॉट का प्रयास किया। प्रत्येक छात्र के लिए सफल शॉट्स की संख्या इस प्रकार है: 5,4,3,",
+          "test_row_index": 471,
+          "test_prompt_snip": "मारिसा की कक्षा में 30 छात्र हैं। प्रत्येक छात्र ने वर्ष की शुरुआत 10 पेंसिलों से की थी। दो महीने बाद, कक्षा में कुल पेंसिलों में से 1/5 पेंसिलें इस्तेमाल हो गईं। वर्ष के अंत में, शेष पेंसिलों में से "
+        },
+        {
+          "shingle_decoded": "ॉलर है, लेकि�",
+          "d5_row_index": 4644,
+          "d5_prompt_snip": "एक निश्चित कारखाना एक उत्पाद का उत्पादन करता है। बाजार अनुसंधान के माध्यम से, यह पाया गया है कि उत्पाद की मासिक बिक्री मात्रा $y $(इकाइयों में) बिक्री मूल्य $x $(दस हजार डॉलर प्रति इकाई में) के साथ एक",
+          "test_row_index": 1316,
+          "test_prompt_snip": "मार्क की कार खराब हो जाती है और उसे नया रेडिएटर लगवाना पड़ता है। नए रेडिएटर की कीमत 400 डॉलर है, लेकिन वह इसे कबाड़ की दुकान पर खरीदने जाता है और 80% छूट पर खरीद लेता है। फिर वह इसे लगाने के लिए एक मै"
+        },
+        {
+          "shingle_decoded": "े पहले और बाद म",
+          "d5_row_index": 8705,
+          "d5_prompt_snip": "ग्रेटफुल डेड के बारे में पैराग्राफ को देखते हुए, मुझे बताएं कि वे कब स्थापित हुए थे, मूल सदस्य कौन थे और समूह में अन्य सदस्य कौन थे।\n\nद ग्रेटफुल डेड की स्थापना 1960 के दशक के काउंटरकल्चर के उदय के बीच",
+          "test_row_index": 526,
+          "test_prompt_snip": "एडा की दैनिक बिजली खपत 12 किलोवाट प्रति घंटा है। वह एक ऐसा उपकरण जोड़ने की योजना बना रही है जो प्रतिदिन 2 किलोवाट प्रति घंटा खपत करेगा। यदि एक किलोवाट प्रति घंटा $1.50 है, तो नया उपकरण जोड़ने से पहले "
+        },
+        {
+          "shingle_decoded": "त 60 डॉलर है",
+          "d5_row_index": 32,
+          "d5_prompt_snip": "एक हार्डवेयर स्टोर ने एक सप्ताह में कुछ ग्राफिक्स कार्ड, 14 हार्ड ड्राइव, 8 सीपीयू और 4 जोड़ी रैम बेचे। ग्राफिक्स कार्ड की कीमत 600 डॉलर, हार्ड ड्राइव की कीमत 80 डॉलर, सीपीयू की कीमत 200 डॉलर और रैम क",
+          "test_row_index": 117,
+          "test_prompt_snip": "जॉन अपने 3 बच्चों में से प्रत्येक के लिए 2 जोड़ी जूते खरीदता है। प्रत्येक की कीमत 60 डॉलर है। उसने कितने पैसे चुकाए?"
+        },
+        {
+          "shingle_decoded": "ा की उम्र कितनी ह",
+          "d5_row_index": 11646,
+          "d5_prompt_snip": "अन्ना और काटी आज अपना जन्मदिन मना रहे हैं। अब से तीन साल बाद, अन्ना की उम्र काटी से चार गुना अधिक हो जाएगी, जब अन्ना अब काटी से दो साल बड़ी थी। अगर काटी वर्तमान में हाई स्कूल में है तो अन्ना की उम्र क",
+          "test_row_index": 957,
+          "test_prompt_snip": "शॉना के पिता शॉना से पाँच गुना बड़े हैं। शॉना वर्तमान में आलिया से तीन गुना बड़ी है। अगर आलिया 3 साल की है, तो शॉना के पिता की उम्र कितनी है?"
+        },
+        {
+          "shingle_decoded": "�ाने की ज़रू",
+          "d5_row_index": 6595,
+          "d5_prompt_snip": "यह शनिवार की दोपहर थी और एंड्रयू ऊब गया था। वह सारा दिन टीवी देख रहा था। उसने अपने पिता से कहा, \"कुछ नहीं करना है!\" एंड्रयू के पिता ने कहा, \"मुझे लगता है कि अखबार यहाँ है। शायद हम अखबार में एक विचार प",
+          "test_row_index": 90,
+          "test_prompt_snip": "टेड टी-रेक्स डायनासोर पिकनिक में आलू का सलाद लाने की योजना बना रहा था। वह जानता है कि एक वयस्क डायनासोर 10 पाउंड आलू का सलाद खाएगा, और एक बच्चा एक वयस्क के मुकाबले आधा खाएगा। यदि पिकनिक में 20 वयस्क औ"
+        },
+        {
+          "shingle_decoded": "ं। उसने प्रत्ये�",
+          "d5_row_index": 11775,
+          "d5_prompt_snip": "लीना अपने सभी आठ सबसे करीबी दोस्तों की तस्वीरों और समाचार पत्रों की कतरनों के साथ एक कोलाज बना रही है जो उनकी रुचियों के बारे में हैं। उसने प्रत्येक मित्र के लिए अलग-अलग संख्या में कतरनें निम्नानुसार ",
+          "test_row_index": 42,
+          "test_prompt_snip": "दादी जोन्स ने फायरमैन के लंच के लिए 5 सेब पाई बेक कीं। उसने प्रत्येक पाई को 8 टुकड़ों में काटा और मेहमानों को परोसने के लिए बुफे टेबल पर पाँच पाई रखीं। शाम के अंत में, जब मेहमानों ने पाई के अपने टुकड़"
+        },
+        {
+          "shingle_decoded": "100 मीटर की दौ",
+          "d5_row_index": 6784,
+          "d5_prompt_snip": "साशा, लेशा और कोल्या ने एक साथ 100 मीटर की दौड़ शुरू की। जब साशा ने काम खत्म किया, तो लेशा उससे दस मीटर पीछे थी, और जब लेशा ने काम खत्म किया, तो कोल्या उससे दस मीटर पीछे थी। साशा समाप्त होने पर साशा औ",
+          "test_row_index": 464,
+          "test_prompt_snip": "फिनले ने 100 मीटर की दौड़ में हिस्सा लिया। उसने पहले स्थान से शुरुआत की, लेकिन फिर 5 स्थान पीछे हो गई। फिर वह 2 स्थान आगे बढ़ी, फिर 3 स्थान पीछे हो गई। अंत में, वह दौड़ पूरी करने के लिए 1 स्थान आगे बढ"
+        },
+        {
+          "shingle_decoded": "तियोगिता के लि�",
+          "d5_row_index": 12953,
+          "d5_prompt_snip": "मान लीजिए कि मैरी ने 35 बहुविकल्पीय प्रश्नों के साथ इसी तरह की गणित प्रतियोगिता में भाग लिया था। उसने 90 से अधिक अंक प्राप्त किए, और इससे, जॉन यह निर्धारित करने में सक्षम था कि उसने कितनी समस्याओं को ",
+          "test_row_index": 108,
+          "test_prompt_snip": "हेनरी एक स्थानीय बेकिंग प्रतियोगिता के लिए कुकीज़ बना रहा है। वह पिछले साल की तुलना में दोगुनी कुकीज़ बनाना चाहता है। जब वह बेकिंग खत्म करता है, तो उसे पता चलता है कि उसने वास्तव में जितनी कुकीज़ बनान"
+        },
+        {
+          "shingle_decoded": " और उसके पिता �",
+          "d5_row_index": 6595,
+          "d5_prompt_snip": "यह शनिवार की दोपहर थी और एंड्रयू ऊब गया था। वह सारा दिन टीवी देख रहा था। उसने अपने पिता से कहा, \"कुछ नहीं करना है!\" एंड्रयू के पिता ने कहा, \"मुझे लगता है कि अखबार यहाँ है। शायद हम अखबार में एक विचार प",
+          "test_row_index": 925,
+          "test_prompt_snip": "एक पूल में 10000 गैलन पानी है। एंथनी और उसके पिता एक वॉटर पंप का उपयोग करके पूल में मौजूद पानी की आधी मात्रा से एक टैंक भरते हैं। वे अपने सब्जी के बगीचे में पानी देने के लिए टैंक के पानी का उपयोग करते"
+        },
+        {
+          "shingle_decoded": " नहीं किया जात",
+          "d5_row_index": 3994,
+          "d5_prompt_snip": "निम्नलिखित में से किसका उपयोग वाद्य यंत्र के रूप में नहीं किया जाता है: ड्रम, सिवा या रोल्ड मैट? पिछले प्रश्न को देखते हुए, एक संदर्भ लिखें जिसमें उत्तर हो। यह 1 से 20 वाक्य हो सकता है। संदर्भ:\n\nWrite",
+          "test_row_index": 186,
+          "test_prompt_snip": "रसेल एक पालतू जानवर की दुकान पर काम करता है और कृन्तकों के बीच पुआल वितरित कर रहा है। चूहों को बराबर समूहों में 3 पिंजरों में रखा जाता है और प्रत्येक चूहे को पुआल के 6 टुकड़े दिए जाते हैं। हैम्स्टर के"
+        },
+        {
+          "shingle_decoded": " खो देता है। �",
+          "d5_row_index": 9344,
+          "d5_prompt_snip": "एक परीक्षा में, एक छात्र प्रत्येक सही उत्तर के लिए 4 अंक प्राप्त करता है और प्रत्येक गलत उत्तर के लिए 1 अंक खो देता है। वह सभी 60 प्रश्नों का प्रयास करता है और प्रश्नों की संख्या वह सही तरीके से 44 का",
+          "test_row_index": 1174,
+          "test_prompt_snip": "थॉमस बैंक खाते से 20 डॉलर के नोटों में $1000 निकालता है। घर पहुँचते समय वह 10 नोट खो देता है। उसके बाद, वह बचे हुए नोटों में से आधे का इस्तेमाल बिल चुकाने में करता है। थॉमस फिर अपने पैसे को तीन गुना क"
+        },
+        {
+          "shingle_decoded": "ल कितने खिलौन",
+          "d5_row_index": 2360,
+          "d5_prompt_snip": "अनीस के पास कमारी से 30 अधिक खिलौने हैं। कमरी के डिब्बे में 65 खिलौने हैं। कुल कितने खिलौने हैं?\n\nWrite your entire response, including the reasoning, in Hindi.\n\nFinish your response with this exact p",
+          "test_row_index": 675,
+          "test_prompt_snip": "जेम्स को अपने डॉगी शेल्टर के लिए और खिलौने खरीदने की ज़रूरत है। हर कुत्ते को एक खिलौने की ज़रूरत होती है। जेम्स के पास अभी 4 कुत्तों के लिए 4 खिलौने हैं, लेकिन शेल्टर में अब 8 और कुत्ते हैं। खिलौने खर"
+        }
+      ]
+    },
+    "IFEval-Hi": {
+      "test_rows": 848,
+      "d5_unique_hashes": 16054,
+      "test_unique_hashes": 848,
+      "hash_overlap_count": 0,
+      "ngram_overlap_shingles_count": 2750,
+      "test_rows_with_any_13gram_match": 710,
+      "d5_rows_with_any_13gram_match": 1287,
+      "hash_offenders_sample": [],
+      "ngram_offenders_sample": [
+        {
+          "shingle_decoded": "े बाद उन्होंन",
+          "d5_row_index": 12975,
+          "d5_prompt_snip": "जेरी के कमरे में एक शेल्फ पर 5 एक्शन फिगर और 9 किताबें थीं। बाद में उन्होंने शेल्फ में 7 और एक्शन आंकड़े जोड़े। इसके बाद उन्होंने शेल्फ पर एक्शन फिगर्स और किताबों को एक बारी-बारी से व्यवस्थित करने का ",
+          "test_row_index": 473,
+          "test_prompt_snip": "भारत के इतिहास में उस समय का उल्लेख करें जब मौर्य साम्राज्य के सम्राट अशोक ने युद्ध के बाद अपनी नीतियों में बदलाव किया और युद्ध की विभीषिका को समाप्त करने के लिए धर्म के रास्ते पर चलने का निर्णय लिया "
+        },
+        {
+          "shingle_decoded": "�ुड़ी होती है",
+          "d5_row_index": 14486,
+          "d5_prompt_snip": "पाँच बंदर और पाँच सीढ़ी हैं। प्रत्येक सीढ़ी के शीर्ष पर एक केला होता है। सीढ़ियाँ रस्सियों से जुड़ी होती हैं, जिसमें प्रत्येक रस्सी अलग-अलग सीढ़ियों पर दो पायदानों को जोड़ती है। किसी भी रस्सी में एक स",
+          "test_row_index": 346,
+          "test_prompt_snip": "भारतीय सिनेमा में लोक कथाओं और आधुनिक फिल्में कैसे एक-दूसरे से जुड़ी होती हैं और यह हमारे समाज की संस्कृति को कैसे प्रभावित करती हैं इसके बारे ज्यादा से ज्यादा १५ वाक्यों में  लिखें ?"
+        },
+        {
+          "shingle_decoded": "ों का विश्लेषण",
+          "d5_row_index": 13396,
+          "d5_prompt_snip": "यह निर्धारित करें कि पास्कल के त्रिभुज में पंक्ति 30 तक की कितनी पंक्तियों में यह गुण है कि सिरों को छोड़कर सभी संख्याएँ विषम हैं। उन पंक्तियों का विश्लेषण शामिल करें जिनमें तुलना के लिए केवल सम संख्य",
+          "test_row_index": 239,
+          "test_prompt_snip": "भारत में मनाए जाने वाले प्रमुख त्योहारों का विश्लेषण कीजिए और इन त्योहारों के पीछे की धार्मिक, सांस्कृतिक और ऐतिहासिक महत्ता को समझाइए, साथ ही ध्यान रखें कि उत्तर में अक्षर \"र\" कम से कम ८ बार आना चाहि"
+        },
+        {
+          "shingle_decoded": "�ाने वाले व्य",
+          "d5_row_index": 6534,
+          "d5_prompt_snip": "जावास्क्रिप्ट स्ट्रिंग में डेटा की पहचान करने के लिए उपयोग किए जाने वाले व्याकरण का नाम दें।\n\nWrite your entire response, including the reasoning, in Hindi.",
+          "test_row_index": 845,
+          "test_prompt_snip": "भारत में सबसे लोकप्रिय स्ट्रीट फूड क्या हैं?  क्या भारतीय घरों में आमतौर पर नाश्ते में परोसे जाने वाले व्यंजन क्या हैं? प्रत्येक उत्तर में शब्दों की संख्या 50 से कम होनी चाहिए।\nमॉडल को एक ही प्रश्न के"
+        },
+        {
+          "shingle_decoded": "ूरस्थ शिक्षा",
+          "d5_row_index": 7721,
+          "d5_prompt_snip": "निम्नलिखित का उत्तर देने के लिए चेतना की धारा का उपयोग करें। नाइजीरियाई सरकार ने अंतरिक्ष में पांच उपग्रह प्रक्षेपित किए हैं। 1976 में एक राष्ट्रीय उपग्रह प्रक्षेपित करने की प्रारंभिक योजना को निष्पाद",
+          "test_row_index": 348,
+          "test_prompt_snip": "भारत मे दूरस्थ शिक्षा किस प्रकार शिक्षा प्रणाली को नया आयाम देती है, विशेष रूप से ग्रामीण और दूर-दराज के क्षेत्रों मे? क्या आप इसके लाभ, चुनौतिया और इसके सुधार के उपायों पर चर्चा कर सकते है ? कृपया मु"
+        },
+        {
+          "shingle_decoded": "ों का वर्णन कीज",
+          "d5_row_index": 2650,
+          "d5_prompt_snip": "कार में प्रयुक्त इंजन तथा वायुयान में प्रयुक्त इंजन में प्रमुख अंतरों का वर्णन कीजिए।\n\nWrite your entire response, including the reasoning, in Hindi.\n\nHighlight at least 3 sections in your answer with",
+          "test_row_index": 231,
+          "test_prompt_snip": "आयुर्वेद में प्रयोग होने वाली सबसे दुर्लभ औषधि का नाम बताइए और इसके लाभों का वर्णन कीजिए। अपने उत्तर को दोहरे उद्धरण चिह्नों में लपेटें।"
+        },
+        {
+          "shingle_decoded": "�्यक्त करते हुए",
+          "d5_row_index": 810,
+          "d5_prompt_snip": "समबाहु त्रिभुज ए. बी. सी. $त्रिज्या $5 $के वृत्त में अंकित है। $\\overline {AB} $को $B $के माध्यम से $D $को इंगित करने के लिए बढ़ाएँ ताकि $AD = 15 $हो, और $\\overline {AC} $को $C $के माध्यम से $E $को इं",
+          "test_row_index": 212,
+          "test_prompt_snip": "भारतीय सिनेमा ने किस प्रकार लोक कथाओं को अपने में समाहित किया है, और यह प्रक्रिया समय के साथ कैसे विकसित हुई है? इसके अलावा, सिनेमा ने लोक कथाओं को समाज में पुनर्जीवित करने में क्या भूमिका निभाई है? इ"
+        },
+        {
+          "shingle_decoded": " कैसे संबंधित ह",
+          "d5_row_index": 12061,
+          "d5_prompt_snip": "मुझे निम्नलिखित पाठ का दो वाक्यों का सारांश दें: \"एक वेन आरेख दो या दो से अधिक डेटा सेटों के बीच संबंधों को दिखाता है। वेन आरेख समानता और अंतर को उजागर करने के लिए विशेष रूप से उपयोगी होते हैं और आमतौ",
+          "test_row_index": 115,
+          "test_prompt_snip": "भारत के भौगोलिक स्थिति के बारे में बताइए। भारत के समुद्र तट, पहाड़, नदियाँ और पठार कैसे इसके भौगोलिक विविधता का हिस्सा हैं? भारत के भौगोलिक क्षेत्र में कौन-कौन सी प्रमुख नदी प्रणालियाँ पाई जाती हैं? ह"
+        },
+        {
+          "shingle_decoded": " और पूर्वोत्त",
+          "d5_row_index": 326,
+          "d5_prompt_snip": "लेनोफिलम: लेनोफिलम ऑर्पिन परिवार, क्रैसुलेसी में फूलों के पौधों का एक जीनस है।  इसमें शामिल लगभग सात प्रजातियां संयुक्त राज्य अमेरिका के टेक्सास और पूर्वोत्तर मैक्सिको में पाई जाती हैं।  कुछ अधिकारी इ",
+          "test_row_index": 21,
+          "test_prompt_snip": "भारत में \"संविधान अनुसूची ६ \" की क्या भूमिका है, और यह किस प्रकार पूर्वोत्तर भारत के आदिवासी क्षेत्रों की स्वायत्तता और विशेष अधिकारों को सुनिश्चित करती है? आपके उत्तर का शीर्षक दोहरे कोणीय कोष्ठक में"
+        },
+        {
+          "shingle_decoded": "ने के लिए और अ",
+          "d5_row_index": 679,
+          "d5_prompt_snip": "इस पैराग्राफ के आधार पर, ब्रियोनी का क्या मतलब है जब वह निष्कर्ष पर कहती है: \"\" मुझे लगता है कि यह कमजोरी या चोरी नहीं है, लेकिन दयालुता का एक अंतिम कार्य है, गुमनामी और निराशा के खिलाफ एक स्टैंड, मेर",
+          "test_row_index": 813,
+          "test_prompt_snip": "स्वदेशी आंदोलन के बारे में एक प्रश्नोत्तरी लिखें, जिसमें निम्नलिखित तीन महत्वपूर्ण बुलेट पॉइंट्स हों:\nस्वदेशी आंदोलन की शुरुआत कहाँ और कब हुई थी?\nइस आंदोलन के प्रमुख नेता कौन थे?\nस्वदेशी आंदोलन के प्र"
+        },
+        {
+          "shingle_decoded": "े में जानकारी ह",
+          "d5_row_index": 7948,
+          "d5_prompt_snip": "एक तालिका के साथ एक एच. टी. एम. एल. पृष्ठ बनाएँ जिसमें छात्र आबादी के बारे में जानकारी हो।\n\nWrite your entire response, including the reasoning, in Hindi.\n\nIn your response, the word gnawingly should ",
+          "test_row_index": 374,
+          "test_prompt_snip": "भारत सरकार के संविधान के बारे में एक सरल उत्तर लिखे, जिसमे इसके प्रमुख अंगों जैसे कार्यपालिका, न्यायपालिका, और विधानमंडल के बारे में जानकारी लिखे। अपने उत्तर को कम से कम ४ खंडों को हाइलाइट करे जैसे की"
+        },
+        {
+          "shingle_decoded": "�िए गए वाक्य क",
+          "d5_row_index": 10729,
+          "d5_prompt_snip": "अल्पविराम के स्थान पर अल्पविराम का प्रयोग करते हुए दिए गए वाक्य को पुनः लिखिए।\n\nवह एक शर्मीली लड़की थी, फिर भी वह सार्वजनिक रूप से बोल पाती थी।\n\nWrite your entire response, including the reasoning, in",
+          "test_row_index": 7,
+          "test_prompt_snip": "भारत की सबसे महत्वपूर्ण और ऐतिहासिक एमारते कौन सी हैं? पहले दिए गए वाक्य को बिना किसी परिवर्तन के बिल्कुल वैसा ही दोहराएं, फिर अपना जवाब दें।"
+        },
+        {
+          "shingle_decoded": " से अलग किया जा�",
+          "d5_row_index": 326,
+          "d5_prompt_snip": "लेनोफिलम: लेनोफिलम ऑर्पिन परिवार, क्रैसुलेसी में फूलों के पौधों का एक जीनस है।  इसमें शामिल लगभग सात प्रजातियां संयुक्त राज्य अमेरिका के टेक्सास और पूर्वोत्तर मैक्सिको में पाई जाती हैं।  कुछ अधिकारी इ",
+          "test_row_index": 76,
+          "test_prompt_snip": "भारत के प्राचीन इतिहास के बारे में एक निबंध लिखें, जिसमें प्रमुख घटनाओं का वर्णन हो। ध्यान रहे की आपके उत्तर में ३ पैराग्राफ हों और इन पैराग्राफ को *** से अलग किया जाए।"
+        },
+        {
+          "shingle_decoded": " अपने आप में व",
+          "d5_row_index": 1247,
+          "d5_prompt_snip": "सरलता से समझाइए कि गिटार का सही उत्तर क्यों हैः अनुच्छेद: रिहर्सल डिनर में, अन्ना के बैंड के साथी \"अन्ना\" को ऑडिशन के लिए चुपके से भागने के लिए मनाने की कोशिश करने आए, लेकिन उन्हें सुरक्षा द्वारा पकड़",
+          "test_row_index": 102,
+          "test_prompt_snip": "भारतीय अर्थव्यवस्था अपने आप में विविधता और जटिलता से भरी हुई है। क्या आप भारत की अर्थव्यवस्था के तीन मुख्य क्षेत्रों - कृषि, उद्योग और सेवा - पर विस्तृत प्रकाश डाल सकते हैं? प्रत्येक क्षेत्र के महत्व,"
+        },
+        {
+          "shingle_decoded": " करें और प्रत्ये�",
+          "d5_row_index": 10649,
+          "d5_prompt_snip": "$S = (1, x, x ^ 2, \\ldot, x ^ {50}) $वास्तविक संख्याओं के अनुक्रम को देखते हुए, $A (S) = \\left (\\frac {a _ 1 + a _ 2} {2}, \\frac {a _ 2 + a _ 3} {2}, \\ldot, \\frac {a _ {49} + a _ {50} {2}) $को परिभाषि",
+          "test_row_index": 120,
+          "test_prompt_snip": "दक्षिण भारतीय खाने की विविधता और उसकी विशेषताएँ पर एक विस्तृत विवरण दीजिए। कृपया उत्तर को ठीक ३ पैराग्राफ्स में विभाजित करें और प्रत्येक पैराग्राफ को *** (तीन तारे) से अलग करें।"
+        },
+        {
+          "shingle_decoded": "ते हैं। अपने �",
+          "d5_row_index": 65,
+          "d5_prompt_snip": "अनुच्छेद: अधिकांश कोरियाई स्पा में लिंग-विशिष्ट नग्न क्षेत्र होते हैं, जिसका अर्थ है कि आप निर्दिष्ट क्षेत्रों की सीमाओं के भीतर नग्न होने के लिए स्वतंत्र हैं। तो, पुरुष क्षेत्र में, पुरुष नग्न होने क",
+          "test_row_index": 311,
+          "test_prompt_snip": "भारत की अर्थव्यवस्था के प्रमुख क्षेत्रों, जैसे कृषि, विनिर्माण और सेवा क्षेत्र, के बारे में विस्तार से लिखिए। इसके साथ यह भी बताइए कि इन क्षेत्रों का भारतीय अर्थव्यवस्था में कितना योगदान है और यह किस "
+        },
+        {
+          "shingle_decoded": " से शुरू करें।",
+          "d5_row_index": 863,
+          "d5_prompt_snip": "इस पर आधारित एक लेख लिखें \"पीछे की ओर <unk>3<unk> आकार या कर्सिव में कैपिटल <unk>E<unk> से शुरू करें। निचली पंक्ति के अंत में एक लूप बनाएँ. आकार के शीर्ष पर एक छोटा लूप बनाएं। पूर्ण रूप के लिए, मुख्य ",
+          "test_row_index": 309,
+          "test_prompt_snip": "आयुष पद्धति से भारत में लोग कैसे स्वस्थ रहते हैं? तीन बातें लिखें और हर बात को **मुख्य अंश** के रूप में दिखाएं। अपने उत्तर में तीन बातें लिखें और हर बात को **मुख्य अंश** से शुरू करें।"
+        },
+        {
+          "shingle_decoded": " है और इसमें �",
+          "d5_row_index": 41,
+          "d5_prompt_snip": "द प्रेसिडेंट्स मिस्ट्री: द प्रेसिडेंट्स मिस्ट्री फिल रोसेन द्वारा निर्देशित 1936 की अमेरिकी फिल्म है।\nआई किल्ड दैट मैन: आई किल्ड दैट मैन फिल रोसेन द्वारा निर्देशित 1941 की अमेरिकी फिल्म है जो उनकी 193",
+          "test_row_index": 353,
+          "test_prompt_snip": "भारत सरकार की संरचना में विभिन्न संस्थाएं और उनके कार्य होते हैं, जो देश के विकास और शासन में महत्वपूर्ण भूमिका निभाते हैं। इनमें से राष्ट्रपति, प्रधानमंत्री, संसद, उच्चतम न्यायालय, और अन्य सरकारी विभ"
+        },
+        {
+          "shingle_decoded": " की अर्थव्यवस्�",
+          "d5_row_index": 3567,
+          "d5_prompt_snip": "यह विश्व की अर्थव्यवस्था को कैसे प्रभावित करता है? पिछले प्रश्न को देखते हुए, एक संदर्भ लिखें जिसमें उत्तर हो। यह 1 से 20 वाक्य हो सकता है। संदर्भ:\n\nWrite your entire response, including the reasoning",
+          "test_row_index": 69,
+          "test_prompt_snip": "भारत की अर्थव्यवस्था के दो मुख्य क्षेत्रों के नाम बताइए और उनके बारे में [खासियत१], [खासियत२], [खासियत३], [खासियत४], [खासियत५] के साथ पाँच-पाँच लाइनें लिखिए। मुझे हर क्षेत्र के लिए कम से कम पाँच प्लेस"
+        },
+        {
+          "shingle_decoded": " दिए गए वाक्य",
+          "d5_row_index": 3601,
+          "d5_prompt_snip": "एक पायथन लिपि बनाएँ जो किसी दिए गए वाक्य में किसी विशिष्ट शब्द की घटनाओं की संख्या का पता लगाती है।\n\nयह एक नमूना वाक्य है।\n\nWrite your entire response, including the reasoning, in Hindi.",
+          "test_row_index": 7,
+          "test_prompt_snip": "भारत की सबसे महत्वपूर्ण और ऐतिहासिक एमारते कौन सी हैं? पहले दिए गए वाक्य को बिना किसी परिवर्तन के बिल्कुल वैसा ही दोहराएं, फिर अपना जवाब दें।"
+        },
+        {
+          "shingle_decoded": " के विस्तार में",
+          "d5_row_index": 10598,
+          "d5_prompt_snip": "द्विपद $(x+ \\frac {6}{x})^{6}$ के विस्तार में, स्थिर पद\\_\\_\\_\\_\\_\\_ है।\n\nWrite your entire response, including the reasoning, in Hindi.\n\nIn your response, the word predescribe should appear 13 times.",
+          "test_row_index": 129,
+          "test_prompt_snip": "भारतीय इतिहास के परिप्रेक्ष्य में यह समझाना अत्यंत महत्वपूर्ण है कि गुप्तकालीन शासन के दौरान विज्ञान, कला, साहित्य और खगोलशास्त्र का विकास भारतीय संस्कृति के विस्तार में कैसे सहायक रहा। इसके अलावा, यह"
+        },
+        {
+          "shingle_decoded": " ध्यान दें कि क",
+          "d5_row_index": 3135,
+          "d5_prompt_snip": "लेख: अपने ओवन के ब्रॉयलर भाग को चालू करें और इसे कम से कम 5 मिनट के लिए प्रीहीट होने दें। यदि आपके ब्रॉयलर में उच्च और निम्न सेटिंग है, तो इसे उच्च पर स्विच करें। ध्यान दें कि कुछ ब्रॉयलरों में केवल ऑ",
+          "test_row_index": 294,
+          "test_prompt_snip": "भारत में खाने-पीने की विविधता इतनी समृद्ध है कि हर राज्य और क्षेत्र की अपनी एक खास पहचान है। क्या आप मुझे भारतीय खाने की विभिन्न श्रेणियों के बारे में ठीक 6 पैराग्राफ में जानकारी दे सकते हैं? कृपया प्"
+        },
+        {
+          "shingle_decoded": "ों पर विचार करे�",
+          "d5_row_index": 2233,
+          "d5_prompt_snip": "एक डाई को दो बार फेंका जाता है। मान लीजिए कि $a $वह संख्या है जो पहले फेंकने पर दिखाई देती है और $b $वह संख्या है जो दूसरे फेंकने पर दिखाई देती है। दो पंक्तियों पर विचार करें $l _ {1}: अक्ष + द्वारा =",
+          "test_row_index": 390,
+          "test_prompt_snip": "भारतीय समाज में स्त्री सशक्तिकरण के विषय पर एक रिपोर्ट लिखे, महिला रोजगार, महिला शिक्षा, रोजगार के अवसर और राजनीतिक सहभागिता जैसे प्रमुख अंशों पर विचार करें।अपने उत्तर के कम से कम 4 खंडों को मार्कडाउन"
+        },
+        {
+          "shingle_decoded": " हैं, जिन्हों",
+          "d5_row_index": 1687,
+          "d5_prompt_snip": "एडविन ने NBA में कितने खेल खेले?\n\nएडवर्ड अर्नेट जॉनसन (जन्म 1 मई, 1959) एक अमेरिकी पूर्व पेशेवर बास्केटबॉल खिलाड़ी हैं, जिन्होंने नेशनल बास्केटबॉल एसोसिएशन (एनबीए) में 17 सीज़न और अपने करियर के बीच मे",
+          "test_row_index": 265,
+          "test_prompt_snip": "भारत के इतिहास में कई महत्वपूर्ण घटनाएँ और व्यक्तित्व रहे हैं, जिन्होंने देश को आकार दिया। निम्नलिखित निर्देशों का पालन करते हुए उत्तर दें:\n\n\"पहला\" 1857 की क्रांति और 1947 की स्वतंत्रता संग्राम के बीच"
+        },
+        {
+          "shingle_decoded": "ा उल्लेख किया �",
+          "d5_row_index": 3451,
+          "d5_prompt_snip": "पाठ पढ़ें और प्रश्नों के उत्तर दें।  अध्याय XX.  \"एक सफेद पाल के रूप में सफेद एक अंधेरे समुद्र पर. जब आधा क्षितिज बादल से ढका हुआ और आधा मुक्त होता है, धुंधली लहर और आकाश के बीच तैरता है, तो मनुष्य की",
+          "test_row_index": 742,
+          "test_prompt_snip": "सोचिए ऐसे किसी क्षेत्र के बारे में जहाँ समस्याओं का सामना किया जा रहा है और वहाँ के लोग बदलावों के प्रति जागरूक हैं और पर्यावरण संरक्षण के उपायों को बढ़ावा दे रहे हैं। ध्यान दें कि आपके उत्तर में 'प्र"
+        },
+        {
+          "shingle_decoded": "लग-अलग क्षेत्रो",
+          "d5_row_index": 1140,
+          "d5_prompt_snip": "वर्बेना: वर्बेना (, वर्वेन) वर्बेनेसिया परिवार में एक जीनस है।  इसमें वार्षिक और बारहमासी जड़ी-बूटियों या अर्ध-लकड़ी वाले फूलों के पौधों की लगभग 250 प्रजातियां हैं।  अधिकांश प्रजातियाँ अमेरिका और एशिय",
+          "test_row_index": 689,
+          "test_prompt_snip": "आपको भारत के दो प्रमुख व्यक्तियों के बारे में जानकारी देनी है जो अलग-अलग क्षेत्रों में प्रसिद्ध हैं। इस प्रश्न को फिर से  दोहराएं:। \nपहले व्यक्ति के बारे में विवरण एक <<शीर्षक>> के साथ प्रस्तुत करें।\n"
+        },
+        {
+          "shingle_decoded": "�तंत्रता के लिए",
+          "d5_row_index": 12368,
+          "d5_prompt_snip": "फ्रेड एलीसन कितनी बार कैद से भागने की कोशिश करता है?\n\nब्रिटिश कप्तान फ्रेड एलीसन ने अपनी नई पत्नी, मोनिका को विदाई दी, जिसे वह केवल छह दिनों से जानता है, और प्रथम विश्व युद्ध में सेवा करने के लिए निकल",
+          "test_row_index": 424,
+          "test_prompt_snip": "भारतीय स्वतंत्रता संग्राम के प्रमुख नेता कौन थे और उन्होंने कैसे स्वतंत्रता के लिए संघर्ष किया। सबसे पहले ऊपर दिए गए वाक्य कोण बिना किसी बदलाव के शब्दशः दोहराए फिर अपना उत्तर दें।"
+        },
+        {
+          "shingle_decoded": " में संक्षिप्त �",
+          "d5_row_index": 6259,
+          "d5_prompt_snip": "एंड्रोसेस: एंड्रोसेस, जिसे आमतौर पर रॉकजैस्मीन के रूप में जाना जाता है, प्रिमुलासी परिवार में एक जीनस है, जो प्रजातियों की संख्या में \"प्रिमुला\" के बाद दूसरे स्थान पर है।  यह मुख्य रूप से आर्कटिक-अल्प",
+          "test_row_index": 790,
+          "test_prompt_snip": "भारत में स्थित शीर्ष 5 गैर-सरकारी संगठनों (एनजीओ) के बारे में जानकारी प्रदान करें जो शिक्षा के क्षेत्र में काम कर रहे हैं।  प्रत्येक संगठन के बारे में संक्षिप्त विवरण, उनके द्वारा किए गए कार्यों के उद"
+        },
+        {
+          "shingle_decoded": " परिभाषित करता ह",
+          "d5_row_index": 8201,
+          "d5_prompt_snip": "एक सी #वर्ग का निर्माण करें जो एक छात्र की आई. डी. और नाम को संग्रहीत करता है और आई. डी. को वापस करने के लिए एक विधि को परिभाषित करता है।\n\nWrite your entire response, including the reasoning, in Hindi",
+          "test_row_index": 772,
+          "test_prompt_snip": "भारत मे इंडोसेन्ट्रिसम के विचार का समाज और राजनीति पर क्या प्रभाव पड़ा है? इसने भारतीय संस्कृति और पहचान को कीस प्रकार से परिभाषित किया है? क्या आप इसके ऐतिहासिक विकास और वर्तमान प्रासंगिकता का विवरण द"
+        },
+        {
+          "shingle_decoded": " को बेहतर बनान",
+          "d5_row_index": 4884,
+          "d5_prompt_snip": "इनवॉइस प्रबंधन को बेहतर बनाने वाले तीन विचारों पर मंथन करें।\n\nWrite your entire response, including the reasoning, in Hindi.\n\nHighlight at least 3 sections in your answer with markdown, i.e. *highligh",
+          "test_row_index": 57,
+          "test_prompt_snip": "भारतीय मुहावरों का समाज में क्या महत्व है और उनका दैनिक जीवन में कैसे उपयोग किया जाता है, इस पर २५०  शब्दों में लिखें। इसके अलावा, यह भी बताएं कि किस प्रकार मुहावरे भारतीय संस्कृति, भाषा और विचारधारा "
+        },
+        {
+          "shingle_decoded": "ो बेहतर बनाने",
+          "d5_row_index": 4884,
+          "d5_prompt_snip": "इनवॉइस प्रबंधन को बेहतर बनाने वाले तीन विचारों पर मंथन करें।\n\nWrite your entire response, including the reasoning, in Hindi.\n\nHighlight at least 3 sections in your answer with markdown, i.e. *highligh",
+          "test_row_index": 57,
+          "test_prompt_snip": "भारतीय मुहावरों का समाज में क्या महत्व है और उनका दैनिक जीवन में कैसे उपयोग किया जाता है, इस पर २५०  शब्दों में लिखें। इसके अलावा, यह भी बताएं कि किस प्रकार मुहावरे भारतीय संस्कृति, भाषा और विचारधारा "
+        },
+        {
+          "shingle_decoded": " कैसे काम करती ह",
+          "d5_row_index": 9301,
+          "d5_prompt_snip": "डायनेमिक प्रोग्रामिंग कैसे काम करती है?\n\nWrite your entire response, including the reasoning, in Hindi.",
+          "test_row_index": 545,
+          "test_prompt_snip": "भारत में संघीय शासन व्यवस्था कैसे काम करती है, इसका एक विवरणात्मक लेख लिखें। अपने उत्तर के कम से कम चार खंडों को * मार्कडाउन में हाइलाइट करें जैसे कि *प्रमुख अंश*। याद रहे की आपके उत्तर में \"राज्य\" शब"
+        },
+        {
+          "shingle_decoded": "ैयार करें जो �",
+          "d5_row_index": 5867,
+          "d5_prompt_snip": "एक एस. क्यू. एल. प्रश्न तैयार करें जो विभाग ए में काम करने वाले सभी कर्मचारियों का औसत वेतन प्राप्त करता है।\n\nWrite your entire response, including the reasoning, in Hindi.",
+          "test_row_index": 213,
+          "test_prompt_snip": "भारत के सभी प्रमुख भौगोलिक क्षेत्रों के बारे में विस्तार से जानकारी दें जिसमें आप पहाड़ों नदियों पठारों मैदानों और समुद्री तटों के बारे में अलग-अलग खंडों में चर्चा करें लेकिन उत्तर शुरू करने से पहले क"
+        },
+        {
+          "shingle_decoded": " देखा जा सकता ह",
+          "d5_row_index": 5163,
+          "d5_prompt_snip": "क्रेपिडोमेन्स वेनोसम: क्रेपिडोमेन्स वेनोसम, नसों वाला ब्रिस्टल-फ़र्न या ब्रिस्टल फिल्मी फ़र्न, हाइमेनोफ़िलेसी परिवार में एक फ़र्न है।  यह केवल गीले जंगलों में पाया जाता है, मुख्य रूप से नरम पेड़ फर्न,",
+          "test_row_index": 420,
+          "test_prompt_snip": "भारतीय समाज में महिलाओं की स्थिति में आए बदलावों का विश्लेषण कीजिए और यह कैसे शिक्षा, स्वतंत्रता, और अधिकार के क्षेत्रों में सुधार के रूप में देखा जा सकता है। शिक्षा, स्वतंत्रता, और अधिकार ये शभ होने "
+        },
+        {
+          "shingle_decoded": " में कहानी कहने क",
+          "d5_row_index": 4133,
+          "d5_prompt_snip": "प्रश्न: क्या द रूकी और घोस्टोपोलिस दृश्य माध्यम में कहानी कहने के दोनों उदाहरण हैं?\n\nWrite your entire response, including the reasoning, in Hindi.",
+          "test_row_index": 11,
+          "test_prompt_snip": "भारतीय सिनेमा में लोककथाओं पर आधारित फिल्मों का महत्व समझाइए, जिसमें यह बताएं कि इन फिल्मों ने भारतीय समाज और संस्कृति पर क्या प्रभाव डाला है और वे किस तरह से हमारी पुरानी कहानियों और परंपराओं को जीवि"
+        },
+        {
+          "shingle_decoded": "ी लोकप्रियता के",
+          "d5_row_index": 10807,
+          "d5_prompt_snip": "गद्यांश से मुख्य विचार को सारांशित करें।\n\n2020 के अंत में, बिटकॉइन सबसे लोकप्रिय क्रिप्टो करेंसी बनी हुई है। इसकी सुरक्षा, विकेंद्रीकरण और कम लेनदेन लागत के कारण इसकी लोकप्रियता में वृद्धि हुई है। इसक",
+          "test_row_index": 95,
+          "test_prompt_snip": "समोसा की उत्पत्ति और भारतीय समाज में इसकी लोकप्रियता के बारे में विस्तार से बताएं। याद रहे की पहले ऊपर दिए गए वाक्य को बिना किसी बदलाव के सैम तो सैम दोहराएं फिर अपना उत्तर दें।"
+        },
+        {
+          "shingle_decoded": "ं होने चाहिए। �",
+          "d5_row_index": 5852,
+          "d5_prompt_snip": "पर्वतारोहण प्रतियोगिता में भाग लेने वाले 172 छात्रों में से 45 उन्नत पर्वतारोही, 70 मध्यवर्ती पर्वतारोही और 57 शुरुआती हैं। उन्नत पर्वतारोहियों के पास प्रत्येक के लिए 80 अनुभव अंक होते हैं, मध्यवर्ती ",
+          "test_row_index": 589,
+          "test_prompt_snip": "भारत में कई भव्य महल हैं, जो अपनी स्थापत्य कला, ऐतिहासिक महत्व और सांस्कृतिक विरासत के लिए प्रसिद्ध हैं। इनमें से किसी दो महलों का संक्षिप्त विवरण दें। ध्यान दें कि आपके उत्तर में \"राजा\", \"रानी\" और \"द"
+        },
+        {
+          "shingle_decoded": "�र इसके परिणाम",
+          "d5_row_index": 3223,
+          "d5_prompt_snip": "कोनराड जेनिस: कोनराड जेनिस (जन्म 11 फरवरी, 1928) एक अमेरिकी जैज़ ट्रॉम्बोनिस्ट और अभिनेता हैं। जेनिस को \"मोर्क एंड मिंडी\" में मिंडी मैककोनेल के पिता फ्रेडरिक की भूमिका निभाने के लिए जाना जाता है।\nमाइक",
+          "test_row_index": 748,
+          "test_prompt_snip": "भारत विभाजन के समय के कारण और इसके परिणामों के बारे में बताते हुए पोस्ट लिखे जिसमें \"बांग्लादेश\" ये शब्द कम से कम 2 बार आए। अपने पोस्ट में कम से कम तीन खंडों को मार्कडाउन में हाइलाइट करें जैसे कि *प्र"
+        },
+        {
+          "shingle_decoded": " का क्या महत्व ह�",
+          "d5_row_index": 6873,
+          "d5_prompt_snip": "कार्यस्थल में प्रेरणा का क्या महत्व है\n\nWrite your entire response, including the reasoning, in Hindi.",
+          "test_row_index": 119,
+          "test_prompt_snip": "भारतीय राजनीति में संसदीय प्रणाली और राष्ट्रपति प्रणाली के बीच अंतर क्या है? भारत में संसद की भूमिका क्या होती है और इसका गठन किस प्रकार किया जाता है? भारतीय राजनीति में चुनावी प्रक्रिया और दलों के यो"
+        },
+        {
+          "shingle_decoded": " दौरान आपके �",
+          "d5_row_index": 6822,
+          "d5_prompt_snip": "लेख: आजकल बाजार में कुछ अलग प्रकार के चेरी हैं, और एक विशेष प्रकार का उपयोग करने से आपकी शराब का स्वाद प्रभावित होगा। यहाँ कुछ बातों पर विचार करें: मीठी शराब के लिए काली चेरी या मीठी चेरी का प्रयोग कर",
+          "test_row_index": 214,
+          "test_prompt_snip": "भारत के फिल्म उद्योग में लोक कथाओं के प्रभाव को समझाइए और यह बताइए कि किस प्रकार इन कथाओं को फिल्मी कहानियों में रूपांतरित किया गया है इसके दौरान आपके उत्तर के कम से कम ४ खंडों को * मार्कडाउन में हाइल"
+        },
+        {
+          "shingle_decoded": " जाना चाहिए। �",
+          "d5_row_index": 1671,
+          "d5_prompt_snip": "आपका आग का गड्ढा खाली मिट्टी पर बनाया जाना चाहिए। यदि आप किसी ऐसे स्थान पर हैं जहाँ आग बुझाने के लिए एक निश्चित क्षेत्र है (जैसे कि एक शिविर स्थल), तो आपको अपनी आग वहाँ ही जलानी चाहिए। यदि आप अधिक निर",
+          "test_row_index": 331,
+          "test_prompt_snip": "भारत के भौगोलिक क्षेत्रफल और विशेषताओं के बारे में बताएं।सभी अनुभागों को अनुभाग n के रूप  से वर्गीकृत किया जाना चाहिए। जहाँ n एक संख्या है।"
+        },
+        {
+          "shingle_decoded": " पर्यावरणीय प्रभ",
+          "d5_row_index": 13171,
+          "d5_prompt_snip": "निरंतर उड़ान के पर्यावरणीय प्रभावों का वर्णन कीजिए\n\nWrite your entire response, including the reasoning, in Hindi.\n\nFinish your response with this exact phrase That's crazy.. No other words should fol",
+          "test_row_index": 80,
+          "test_prompt_snip": "भारत मे वनों की कटाई के कारणों और इसके पर्यावरणीय प्रभाओ पर चर्चा करे । इसमे जलवायु परिवर्तन, जैव विविधता के नुकसान और मिट्टी के कटाव जैसी समस्याओ पर प्रकाश डाले। साथ ही वनों के संरक्षण के लिए सरकार द"
+        },
+        {
+          "shingle_decoded": " को एक उपयुक्त",
+          "d5_row_index": 6757,
+          "d5_prompt_snip": "एक सी + + प्रोग्राम बनाएँ जो उपयोगकर्ता को अपनी उम्र टाइप करने के लिए कहे और उपयोगकर्ता को एक उपयुक्त संदेश प्रिंट करेगा।\n\nWrite your entire response, including the reasoning, in Hindi.",
+          "test_row_index": 375,
+          "test_prompt_snip": "भारतीय शिक्षा प्रणाली के बारे में विस्तृत रूप से बताइए। इसमें प्राथमिक शिक्षा, उच्च माध्यमिक शिक्षा, और उच्च शिक्षा के बीच का संबंध कैसे स्थापित किया जाता है, यह समझाइए। इसके अलावा, सरकारी और निजी संस"
+        },
+        {
+          "shingle_decoded": "िशेषताओं का वर",
+          "d5_row_index": 533,
+          "d5_prompt_snip": "एच. टी. एम. एल. की विशेषताओं का वर्णन करें।\n\nWrite your entire response, including the reasoning, in Hindi.",
+          "test_row_index": 289,
+          "test_prompt_snip": "भारत के प्रमुख जलवायु क्षेत्रों के बारे में जानकारी दे और उनकी विशेषताओं का वर्णन करें। इसमें उष्णकटिबंधीय, शीतोष्ण, मॉनसून , और रेगिस्तानी जैसे शब्दों को शामिल करना न भूले।"
+        },
+        {
+          "shingle_decoded": " हैं जिन्होंन",
+          "d5_row_index": 1525,
+          "d5_prompt_snip": "कैरिन क्लोंडा: कैरिन लिडिया क्लोंडा (जन्म 1 मार्च 1961) एक पूर्व ऑस्ट्रेलियाई स्क्वैश खिलाड़ी और खेल प्रशासक हैं।\nहार्टले लोब्बन: हार्टले डब्ल्यू लोब्बन (9 मई 1926-15 अक्टूबर 2004) जमैका में जन्मे प्र",
+          "test_row_index": 274,
+          "test_prompt_snip": "क्या आप बता सकते हैं कि भारत के इतिहास में कौन-कौन से प्रमुख अन्वेषक (Explorers) हुए हैं जिन्होंने देश के विभिन्न भागों की खोज की थी? इस सवाल का जवाब २ पैराग्राफ मे दे और पहले पैराग्राफ का पहला शब्द \""
+        },
+        {
+          "shingle_decoded": "्वोच्च न्याया�",
+          "d5_row_index": 5693,
+          "d5_prompt_snip": "प्रश्न: क्या दोनों विकार्ड बनाम। फिलबर्न और स्ट्रिकलैंड बनाम। वाशिंगटन संयुक्त राज्य अमेरिका के सर्वोच्च न्यायालय तक पहुँचता है?\n\nWrite your entire response, including the reasoning, in Hindi.\n\nInclud",
+          "test_row_index": 35,
+          "test_prompt_snip": "भारत की न्यायपालिका की संरचना और कार्यप्रणाली का वर्णन करे। इसके विभिन्न स्तरों जैसे की सर्वोच्च न्यायालय, उच्च न्यायालय और अधीनस्थ न्यायालयों की भूमिकाओ और जिम्मेदारियों पर चर्चा करे। न्यायपालिका की "
+        },
+        {
+          "shingle_decoded": " हल करने के लिए क",
+          "d5_row_index": 15036,
+          "d5_prompt_snip": "निम्नलिखित समस्या को हल करने के लिए किस प्रकार के कार्य की आवश्यकता है\n\nसंख्याओं की दी गई सूची की औसत आयु की गणना करें।\n\nWrite your entire response, including the reasoning, in Hindi.\n\nFinish your res",
+          "test_row_index": 777,
+          "test_prompt_snip": "200 शब्दों में भारत में शिक्षा के क्षेत्र में कौन सी प्रमुख चुनौतियाँ हैं और उन्हें हल करने के लिए कौन से कदम उठाए गए हैं इसपे 2 बार प्रतिक्रिया दे और उन्हे ****** से अलग करें?   \"प्रतिबंधित\" शब्द का "
+        },
+        {
+          "shingle_decoded": "�र्शाया गया ह�",
+          "d5_row_index": 2457,
+          "d5_prompt_snip": "यह देखते हुए कि एक अनुक्रम $\\{a\\_n\\}$ के पहले $n$ शब्दों का योग $S\\_n$ है, और $S\\_n=2^{n}a\\_n-1$, अनुक्रम $\\{\\frac{a\\_n}{a_{n+1}}\\}$ के पहले $n$ शब्दों का योग ज्ञात करें, जिसे $T\\_n=$ `____` के रूप मे",
+          "test_row_index": 1,
+          "test_prompt_snip": "भारतीय सिनेमा मे लोककथाओ के प्रभाव को कैसे दर्शाया गया है और कीस प्रकार इन कथाओ को फिल्मी रूप मे पेश किया गया है ? क्या आप मुझे ठीक चार पैराग्राफ लिख सकते है, जिनमे से प्रत्येक को दो नई लाइनों से अलग "
+        },
+        {
+          "shingle_decoded": "ा वर्णन करें। �",
+          "d5_row_index": 5570,
+          "d5_prompt_snip": "तथ्यों की एक सूची दी गई है, उन तथ्यों द्वारा वर्णित व्यक्ति की विशेषताओं का वर्णन करें।\n\nवह जिम्मेदार, संपूर्ण और संगठित है।\n\nWrite your entire response, including the reasoning, in Hindi.\n\nIn your en",
+          "test_row_index": 136,
+          "test_prompt_snip": "भारत के विभिन्न भूगोलिक क्षेत्रों की विशेषताओं को लेकर एक जटिल चर्चा तैयार करें। इस चर्चा में चार पैराग्राफ होने चाहिए, और प्रत्येक पैराग्राफ में नई पंक्ति के साथ स्पष्ट रूप से अलग-अलग विचार प्रस्तुत "
+        },
+        {
+          "shingle_decoded": "ो सुनिश्चित करन",
+          "d5_row_index": 1502,
+          "d5_prompt_snip": "द गार्डन (2006 की फिल्म): द गार्डन 2006 की एक अमेरिकी ड्रामा-हॉरर फिल्म है। इसका निर्देशन डॉन माइकल पॉल ने किया था, जिसे सैम बोज़ो ने लिखा था, जिसमें लांस हेनरिक्सन और ब्रायन विमर ने अभिनय किया था। फि",
+          "test_row_index": 590,
+          "test_prompt_snip": "भारत में सार्वजनिक स्वास्थ्य सेवाओं की उपलब्धता और गुणवत्ता को सुनिश्चित करने के लिए सरकार किन प्रमुख योजनाओं को लागू कर रही है? ध्यान रखे की आपका जवाब हिंगलिश मे होना चाहिए और आपका पूरा जवाब दोहे उद्"
+        }
+      ]
+    }
+  }
+}

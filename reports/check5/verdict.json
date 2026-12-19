@@ -1,0 +1,25 @@
+{
+  "pre_declared_threshold": 0.001,
+  "results": [
+    {
+      "epsilon": 0.1,
+      "L0": 0.2201484888792038,
+      "L1": 0.2157144397497177,
+      "grad_norm_L0": 0.41795074939727783,
+      "grad_norm_L1": 0.41153061389923096,
+      "relative_grad_delta": 0.033859026604202765,
+      "pass": true
+    },
+    {
+      "epsilon": 0.01,
+      "L0": 0.2201484888792038,
+      "L1": 0.21969705820083618,
+      "grad_norm_L0": 0.41795074939727783,
+      "grad_norm_L1": 0.4172915816307068,
+      "relative_grad_delta": 0.0033858592641417273,
+      "pass": true
+    }
+  ],
+  "status": "GREEN",
+  "pass": true
+}

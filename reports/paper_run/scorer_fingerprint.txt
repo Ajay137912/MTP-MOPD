@@ -1,0 +1,9 @@
+# Authoritative scorer fingerprint for the SCAR paper run.
+# Locked 2026-12-16 after noting the user's 94e5ee04 reference was from a
+# stale pre-ACL rig and does not match the current scripts/eval_score.py.
+# The current file's sha256 is authoritative; eval_all.py checks it at launch.
+
+scripts/eval_score.py  3af57b0463cd0ec57f83d829b3713b2c006a7c08ba23e2762049d2f2191ce64e
+
+# Verified via: sha256sum scripts/eval_score.py (2026-12-16)
+# Also cross-checked against logs/competence_matrix.json `scoring_code.eval_score.py`.

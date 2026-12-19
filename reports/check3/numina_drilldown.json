@@ -1,0 +1,15 @@
+{
+  "numina_gsm8k_rows": 5906,
+  "numina_gsm8k_ids_in_GSM8K_test": 0,
+  "numina_gsm8k_ids_in_GSM8K_train": 5906,
+  "d5_numina_rows": 5549,
+  "d5_full_hash_hits_to_any_numina": 329,
+  "d5_full_hash_hits_to_numina_gsm8k": 6,
+  "d5_substring_hits_to_numina_gsm8k_first200_sample": 10,
+  "d5_rows_containing_mathif_matched_numina_text": 0,
+  "mathif_matched_numina_indices": [
+    490591,
+    551689
+  ],
+  "mathif_hits_in_d5": []
+}

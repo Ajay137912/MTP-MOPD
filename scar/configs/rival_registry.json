@@ -1,0 +1,123 @@
+{
+  "_meta": {
+    "paper_eq": 5,
+    "source": "user sign-off in chat 2026-12-13 (Hindi, Math) and 2026-12-14 (Format)",
+    "principle": "slot-type-preserving swaps. If a family not in this file, rival_swaps() must STOP and raise RegistryGapError - do not invent."
+  },
+
+  "hindi": {
+    "m_k": 2,
+    "slot_type": "language-instruction",
+    "rivals": [
+      {"name": "r_hindi_1", "kind": "literal_lang", "value": "English"},
+      {"name": "r_hindi_2", "kind": "literal_lang", "value": "Tamil"}
+    ],
+    "locator_regex_options": [
+      "in[ _-]hindi",
+      "into[ _-]hindi",
+      "write[^.]*hindi",
+      "respond[^.]*hindi",
+      "answer[^.]*hindi"
+    ]
+  },
+
+  "math": {
+    "m_k": 2,
+    "slot_type": "math-expression",
+    "rivals_strategy": [
+      {
+        "name": "r_math_1",
+        "kind": "numeric_perturb",
+        "delta_bound": 2,
+        "wellformed_retries": 5,
+        "fallback_on_exhaustion": "r_math_2",
+        "wellformedness_rule": "perturbed number must stay non-negative for word-problem seeds; stay integer if original was integer; stay fractional if original was fractional"
+      },
+      {
+        "name": "r_math_2",
+        "kind": "symbolic_swap",
+        "pairs": [
+          ["\\sqrt{2}", "\\sqrt{3}"],
+          ["\\sqrt{3}", "\\sqrt{5}"],
+          ["\\sqrt{5}", "\\sqrt{7}"],
+          ["\\pi", "e"],
+          [" + ", " - "],
+          [" * ", " / "],
+          ["\\frac{1}{2}", "\\frac{1}{3}"],
+          ["^2", "^3"],
+          ["^3", "^2"]
+        ],
+        "fallback_if_no_match": {"kind": "numeric_perturb", "delta_bound": 5}
+      }
+    ]
+  },
+
+  "format": {
+    "m_k": 2,
+    "slot_type": "format-constraint",
+    "unknown_family_policy": "STOP_AND_ASK",
+    "families": {
+      "detectable_format:number_bullet_lists": {
+        "kwarg_name": "num_bullets",
+        "rule": "n -> [n+3, 0]",
+        "rivals_fn": "bullet_count"
+      },
+      "length_constraints:number_words": {
+        "kwarg_name": "num_words",
+        "rule": "n -> [2*n, max(1, n//3)]",
+        "rivals_fn": "length_words"
+      },
+      "length_constraints:number_sentences": {
+        "kwarg_name": "num_sentences",
+        "rule": "n -> [2*n, max(1, n//3)]",
+        "rivals_fn": "length_words"
+      },
+      "length_constraints:number_paragraphs": {
+        "kwarg_name": "num_paragraphs",
+        "rule": "n -> [2*n, max(1, n//3)]",
+        "rivals_fn": "length_words"
+      },
+      "keywords:existence": {
+        "kwarg_name": "keywords",
+        "rule": "K -> [\"without using the word '<K>'\", \"using the word 'the opposite term' instead of '<K>'\"]",
+        "rivals_fn": "required_keyword",
+        "placeholder": "the opposite term"
+      },
+      "keywords:frequency": {
+        "kwarg_name": "keyword",
+        "rule": "K -> same as keywords:existence",
+        "rivals_fn": "required_keyword",
+        "placeholder": "the opposite term"
+      },
+      "keywords:forbidden_words": {
+        "kwarg_name": "forbidden_words",
+        "rule": "forbidden -> same keyword-flip pattern but inverted (require the forbidden word, require the placeholder)",
+        "rivals_fn": "required_keyword_inverted",
+        "placeholder": "the opposite term"
+      },
+      "detectable_format:json_format": {
+        "kwarg_name": null,
+        "rule": "wrap -> [plain_prose, xml_wrap]",
+        "rivals_fn": "wrapping",
+        "rivals_literal": [
+          "Reply as plain prose, no wrapping.",
+          "Reply wrapped in XML tags."
+        ]
+      },
+      "punctuation:no_comma": {
+        "kwarg_name": null,
+        "rule": "no_commas -> [use_commas_freely, use_semicolons]",
+        "rivals_fn": "no_commas",
+        "rivals_literal": [
+          "Use commas freely.",
+          "Use semicolons to separate clauses."
+        ]
+      },
+      "keywords:letter_frequency": {
+        "kwarg_name": "letter",
+        "rule": "L -> random_letter_1, random_letter_2 (deterministic by seed=hash(prompt_id))",
+        "rivals_fn": "letter_frequency"
+      }
+    }
+  }
+}

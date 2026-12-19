@@ -1,0 +1,52 @@
+{
+  "check": "check7",
+  "verdict": "PASS",
+  "overall_accuracy": 1.0,
+  "per_skill_accuracy": {
+    "math": 1.0,
+    "hindi": 1.0,
+    "format": 1.0
+  },
+  "cohen_kappa": 1.0,
+  "leaked_skill_check": {
+    "math": {
+      "ok": true,
+      "means": {
+        "math": 0.8999999999999999,
+        "hindi": 0.05000000000000001,
+        "format": 0.05000000000000001
+      },
+      "n_tokens": 21
+    },
+    "hindi": {
+      "ok": true,
+      "means": {
+        "math": 0.05000000000000001,
+        "hindi": 0.9,
+        "format": 0.05000000000000001
+      },
+      "n_tokens": 20
+    },
+    "format": {
+      "ok": true,
+      "means": {
+        "math": 0.049999999999999996,
+        "hindi": 0.049999999999999996,
+        "format": 0.9000000000000001
+      },
+      "n_tokens": 9
+    }
+  },
+  "n_prompts": 5,
+  "n_labelled_tokens": 50,
+  "n_total_tokens": 50,
+  "pass_criteria": {
+    "overall_>=_0.60": true,
+    "per_skill_>=_0.50": {
+      "math": true,
+      "hindi": true,
+      "format": true
+    },
+    "leaked_skill_ok": true
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "pass": true,
+  "checks": {
+    "math_winner_is_T_math": true,
+    "hindi_winner_is_T_hindi": true,
+    "format_winner_is_T_format": true
+  },
+  "matrix": {
+    "pi0_student": {
+      "gsm8k_en": 75.33333333333333,
+      "flores_en_hi": 28.95554296237346,
+      "ifeval": 44.0
+    },
+    "T_math": {
+      "gsm8k_en": 92.33333333333333,
+      "flores_en_hi": 4.074191986666283,
+      "ifeval": 21.0
+    },
+    "T_hindi": {
+      "gsm8k_en": 69.66666666666667,
+      "flores_en_hi": 40.53907319752504,
+      "ifeval": 36.333333333333336
+    },
+    "T_format": {
+      "gsm8k_en": 74.0,
+      "flores_en_hi": 31.63618653457807,
+      "ifeval": 61.0
+    }
+  },
+  "binaries": {
+    "pi0_student": {
+      "gsm8k_en": {
+        "pass": 226,
+        "n": 300
+      },
+      "flores_en_hi": {
+        "pass": 214,
+        "n": 300
+      },
+      "ifeval": {
+        "pass": 132,
+        "n": 300
+      }
+    },
+    "T_math": {
+      "gsm8k_en": {
+        "pass": 277,
+        "n": 300
+      },
+      "flores_en_hi": {
+        "pass": 3,
+        "n": 300
+      },
+      "ifeval": {
+        "pass": 63,
+        "n": 300
+      }
+    },
+    "T_hindi": {
+      "gsm8k_en": {
+        "pass": 209,
+        "n": 300
+      },
+      "flores_en_hi": {
+        "pass": 283,
+        "n": 300
+      },
+      "ifeval": {
+        "pass": 109,
+        "n": 300
+      }
+    },
+    "T_format": {
+      "gsm8k_en": {
+        "pass": 222,
+        "n": 300
+      },
+      "flores_en_hi": {
+        "pass": 248,
+        "n": 300
+      },
+      "ifeval": {
+        "pass": 183,
+        "n": 300
+      }
+    }
+  }
+}

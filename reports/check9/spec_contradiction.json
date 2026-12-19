@@ -1,0 +1,4 @@
+{
+  "status": "SPEC_CONTRADICTION",
+  "message": "Spec contradiction in CHECK 9 design: 'Token A: ALL three teachers give it >= 0.3' AND 'Token B: T_math gives 0.9'. On a probability simplex of size 50, T_math(A) >= 0.3 and T_math(B) = 0.9 implies mass >= 1.2 \u2014 impossible. The test needs ONE of the two softened. Standard interpretation (which the Lewis et al. PoE paper uses): weaken A's floor on T0 (the specialist) to a smaller value like 0.08 so B can take 0.9. Request human sign-off before executing."
+}

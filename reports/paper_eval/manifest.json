@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-12-15T02:52:22.520108Z",
+  "dedup_pool": {
+    "size": 19053,
+    "sources": {
+      "d5": 16054,
+      "check11_train": 1000
+    },
+    "d5_file": "data/student_train/opd_composite_train.jsonl",
+    "check11_train_file": "scar_phase0/check11_data/gsm8k_hi_3bullets_train_1000.jsonl"
+  },
+  "datasets": {
+    "math500": {
+      "n_rows": 500,
+      "jsonl": "scar_phase0/paper_eval_data/math500.jsonl",
+      "jsonl_sha256": "9e39da1eed17270573419443d1c691c7b514abba1cfe2063b1e828803673f74b",
+      "hashes_file": "scar_phase0/paper_eval_data/math500.hashes.txt",
+      "leaks_vs_dedup_pool": 0,
+      "source": "HuggingFaceH4/MATH-500 (split=test)",
+      "expected_rows": 500,
+      "row_count_matches_expected": true
+    },
+    "ifeval": {
+      "n_rows": 541,
+      "jsonl": "scar_phase0/paper_eval_data/ifeval.jsonl",
+      "jsonl_sha256": "ef774cf5f7a2ac7e27dc5a289c470b911702eae540d91ecf43d536240aae83d4",
+      "hashes_file": "scar_phase0/paper_eval_data/ifeval.hashes.txt",
+      "leaks_vs_dedup_pool": 0,
+      "source": "google/IFEval (split=train)",
+      "expected_rows": 541,
+      "row_count_matches_expected": true
+    },
+    "ifbench": {
+      "n_rows": 300,
+      "jsonl": "scar_phase0/paper_eval_data/ifbench.jsonl",
+      "jsonl_sha256": "42b3a87dc245ced9537cec8511488a146d13c2edc41ff07d8175e447712b90a2",
+      "hashes_file": "scar_phase0/paper_eval_data/ifbench.hashes.txt",
+      "leaks_vs_dedup_pool": 0,
+      "source": "allenai/IFBench* (split=test)",
+      "expected_rows": 300,
+      "row_count_matches_expected": true
+    },
+    "milu_hi": {
+      "source": "ai4bharat/MILU Hindi (split=test)",
+      "expected_rows": 14837,
+      "error": "FileNotFoundError: could not resolve MILU-hi"
+    },
+    "flores_hi": {
+      "n_rows": 1012,
+      "jsonl": "scar_phase0/paper_eval_data/flores_hi.jsonl",
+      "jsonl_sha256": "2d23bd210b37092011944a946b3853a32794f595c53e445d515aef732ad88329",
+      "hashes_file": "scar_phase0/paper_eval_data/flores_hi.hashes.txt",
+      "leaks_vs_dedup_pool": 0,
+      "source": "facebook/flores eng-hin devtest",
+      "expected_rows": 1012,
+      "row_count_matches_expected": true
+    },
+    "gsm8k_en_test": {
+      "n_rows": 1319,
+      "jsonl": "scar_phase0/paper_eval_data/gsm8k_en_test.jsonl",
+      "jsonl_sha256": "c48dec8d8bba1e62b3a52084c32ef787fb88590537493a3428366fcc4f7fcf1a",
+      "hashes_file": "scar_phase0/paper_eval_data/gsm8k_en_test.hashes.txt",
+      "leaks_vs_dedup_pool": 0,
+      "source": "openai/gsm8k main test",
+      "expected_rows": 1319,
+      "row_count_matches_expected": true
+    }
+  }
+}

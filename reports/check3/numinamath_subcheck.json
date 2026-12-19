@@ -1,0 +1,45 @@
+{
+  "numinamath_cot_total_rows": 859494,
+  "numinamath_cot_sources": {
+    "synthetic_math": 167874,
+    "cn_k12": 276554,
+    "orca_math": 153314,
+    "olympiads": 150563,
+    "synthetic_amc": 62108,
+    "aops_forum": 30192,
+    "math": 7477,
+    "gsm8k": 7342,
+    "amc_aime": 4070
+  },
+  "numinamath_rows_source_eq_gsm8k": 7342,
+  "numinamath_rows_source_contains_gsm8k_substring": 7342,
+  "mathif_total_rows": 420,
+  "mathif_by_source_prefix": {
+    "aime": 60,
+    "huggingfaceh4/gsm8k": 90,
+    "huggingfaceh4/math-500": 90,
+    "zwhe99/simplerl-minerva-math": 90,
+    "zwhe99/simplerl-olympiadbench": 90
+  },
+  "mathif_rows_matching_numinamath_by_hash": 2,
+  "mathif_hits_in_numina": [
+    {
+      "mathif_row": 200,
+      "mathif_id": "level2-single-20",
+      "mathif_source": "HuggingFaceH4/MATH-500",
+      "numina_row": 490591,
+      "numina_source": "synthetic_math",
+      "canonicalised_hash_prefix": "776cd6fee6dfa75c",
+      "problem_snip": "What is the integer value of $x$ in the arithmetic sequence $3^2, x, 3^4$?"
+    },
+    {
+      "mathif_row": 389,
+      "mathif_id": "olympiad-single-29",
+      "mathif_source": "zwhe99/simplerl-OlympiadBench",
+      "numina_row": 551689,
+      "numina_source": "olympiads",
+      "canonicalised_hash_prefix": "3870261f23dd23e3",
+      "problem_snip": "There are 2017 mutually external circles drawn on a blackboard, such that no two are tangent and no three share a common tangent. A tangent segment is a line segment that is a common tangent to two ci"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pass": true,
+  "per_checker": {
+    "gsm8k_hi": 0.99,
+    "ifeval": 1.0,
+    "ifeval_hi": 1.0
+  },
+  "threshold": 0.95
+}

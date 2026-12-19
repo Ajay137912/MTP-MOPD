@@ -1,0 +1,55 @@
+{
+  "check": "check11",
+  "verdict": "PASS",
+  "joint_success": {
+    "pi0": 0.5,
+    "A": 0.5,
+    "B": 0.46,
+    "C": 0.72,
+    "D": 0.66
+  },
+  "mcnemar": {
+    "b_C_wins_only": 11,
+    "c_A_wins_only": 0,
+    "p_two_sided": 0.0009765625
+  },
+  "retention": {
+    "A_uniform": {
+      "drops_pp": {
+        "math": 0.010000000000000009,
+        "bullets": 0.010000000000000009,
+        "hindi": 0.010000000000000009
+      },
+      "ok": true
+    },
+    "B_displacement": {
+      "drops_pp": {
+        "math": 0.020000000000000018,
+        "bullets": 0.019999999999999907,
+        "hindi": 0.020000000000000018
+      },
+      "ok": true
+    },
+    "C_scar_full": {
+      "drops_pp": {
+        "math": -0.12,
+        "bullets": -0.020000000000000018,
+        "hindi": -0.019999999999999907
+      },
+      "ok": true
+    },
+    "D_scar_nobudget": {
+      "drops_pp": {
+        "math": -0.07000000000000006,
+        "bullets": -0.010000000000000009,
+        "hindi": 0.010000000000000009
+      },
+      "ok": true
+    }
+  },
+  "pass_criteria": {
+    "i_C_over_A_>=_2pp_and_mcnemar_<_0.05": true,
+    "ii_retention_within_3pp": true,
+    "iii_C_over_D_>=_1pp": true
+  }
+}

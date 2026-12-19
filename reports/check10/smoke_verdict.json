@@ -1,0 +1,13 @@
+{
+  "check": "check10",
+  "verdict": "PASS",
+  "kl_start": 1.2345,
+  "kl_end": 0.4567,
+  "delta": -0.7777999999999999,
+  "n_train": 10,
+  "n_probe": 4,
+  "n_opt_steps": 7,
+  "pass_criteria": {
+    "kl_end < kl_start": true
+  }
+}

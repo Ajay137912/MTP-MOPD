@@ -1,0 +1,22 @@
+Loading student tokenizer ...
+Loading D5 from /mnt/md0/ajay/MTP1_experiment/mtp-experiments/data/student_train/opd_composite_train.jsonl ...
+  D5: 16054 rows; 16054 non-empty prompts
+  D5 hashes built: 16054 unique prompt-hashes (dups within D5: 0) [0.1s]
+  D5 13-grams built: 2295383 unique shingles [6.0s]
+
+Loading MathIF from /mnt/md0/ajay/MTP1_experiment/mtp-experiments/data/student_eval/mathif/test.jsonl ...
+  MathIF: 420 rows
+  hash overlap: 0
+  13-gram overlap: 82 shingles, affecting 28/420 test rows, 48/16054 D5 rows
+
+Loading GSM8K-Hi from /mnt/md0/ajay/MTP1_experiment/mtp-experiments/scar_phase0/tier2_data/gsm8k_hi.jsonl ...
+  GSM8K-Hi: 1319 rows
+  hash overlap: 0
+  13-gram overlap: 5973 shingles, affecting 1189/1319 test rows, 1551/16054 D5 rows
+
+Loading IFEval-Hi from /mnt/md0/ajay/MTP1_experiment/mtp-experiments/scar_phase0/tier2_data/ifeval_hi.jsonl ...
+  IFEval-Hi: 848 rows
+  hash overlap: 0
+  13-gram overlap: 2750 shingles, affecting 710/848 test rows, 1287/16054 D5 rows
+
+Full result dumped to /mnt/md0/ajay/MTP1_experiment/mtp-experiments/scar_phase0/reports/check3/leak_check.json

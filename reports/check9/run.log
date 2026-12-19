@@ -1,0 +1,24 @@
+=== Teacher distributions (rows=tokens, cols=teachers) ===
+  A: T1=0.3500  T2=0.3500  T3=0.3500
+  B: T1=0.6000  T2=0.5500  T3=0.0500
+  C: T1=0.0300  T2=0.0500  T3=0.5500
+  D: T1=0.0200  T2=0.0500  T3=0.0500
+  column sums (each must be 1.0): [1. 1. 1.]
+
+=== PoE (AND) target, uniform weights 1/3 ===
+  unnormalised products: [0.35       0.25458217 0.09378887 0.03684031]
+  normalised distribution:
+    T_PoE(A) = 0.476054
+    T_PoE(B) = 0.346271
+    T_PoE(C) = 0.127567
+    T_PoE(D) = 0.050108
+  argmax = A
+
+=== Mixture (OR) target, uniform weights 1/3 ===
+    T_mix(A) = 0.350000
+    T_mix(B) = 0.400000
+    T_mix(C) = 0.210000
+    T_mix(D) = 0.040000
+  argmax = B
+
+Files written to /mnt/md0/ajay/MTP1_experiment/mtp-experiments/scar_phase0/reports/check9
